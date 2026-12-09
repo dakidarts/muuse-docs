@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual // MUUSE Documentation</title>
+  <meta name="description" content="Install, configure, run and deploy MUUSE: requirements, Space tour, Content Studio, commerce, newsletter, services, support, settings, editions and troubleshooting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body id="top">
+  <header class="docs-hud">
+    <a class="hud-brand" href="index.html">MUUSE<span>//</span>DOCS</a>
+    <nav class="hud-nav" data-hud-nav aria-label="Documentation">
+      <a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html" class="is-active">Manual</a><a href="changelog.html">Changelog</a><a href="https://muuse-plexus.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
+    </nav>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.0.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
+  </header>
+
+  <main class="page shell" style="padding-top:calc(var(--hud) + 40px);padding-bottom:60px">
+    <p class="eyebrow">MANUAL <b>//</b> OPERATOR'S GUIDE <b>//</b> V1.0.0</p>
+    <h1 class="hero-title" style="font-size:clamp(32px,4.6vw,60px);margin-bottom:14px">The MUUSE manual.</h1>
+    <p class="lede" style="margin-bottom:40px">Everything from installation to the first campaign. Use the index to jump to a system.</p>
+
+    <div class="manual">
+      <aside class="manual-side" aria-label="Manual index">
+        <p class="side-label">Setup</p>
+        <a href="#requirements">01 // Requirements</a>
+        <a href="#install">02 // Installation</a>
+        <a href="#first-run">03 // First run</a>
+        <a href="#space-tour">04 // Space tour</a>
+        <p class="side-label">Publishing</p>
+        <a href="#studio">05 // Content Studio</a>
+        <a href="#blocks">06 // Block library</a>
+        <a href="#collections">07 // Collections</a>
+        <a href="#media">08 // Media library</a>
+        <p class="side-label">Business</p>
+        <a href="#commerce">09 // Commerce &amp; payments</a>
+        <a href="#newsletter">10 // Newsletter</a>
+        <a href="#services">11 // Service workspace</a>
+        <a href="#support">12 // Support desk</a>
+        <p class="side-label">System</p>
+        <a href="#settings">13 // Settings</a>
+        <a href="#accounts">14 // Accounts &amp; security</a>
+        <a href="#editions">15 // Editions &amp; licensing</a>
+        <a href="#deployment">16 // Deployment</a>
+        <a href="#troubleshooting">17 // Troubleshooting</a>
+        <a href="#faq">18 // FAQ</a>
+      </aside>
+
+      <div class="manual-main">
+        <section id="requirements">
+          <h2><span class="h-num">01</span> Requirements</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Component</th><th>Supported</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td>Python</td><td>3.11 – 3.14</td><td>Django 5.2 LTS series.</td></tr>
+                <tr><td>Database</td><td>SQLite / PostgreSQL</td><td>SQLite is fine for development; use PostgreSQL in production.</td></tr>
+                <tr><td>Node</td><td>Optional</td><td>Only needed if you re-export the original template data (<code>scripts/export_content.mjs</code>).</td></tr>
+                <tr><td>Web server</td><td>Gunicorn + Nginx</td><td>Included configs live in <code>deploy/</code>.</td></tr>
+                <tr><td>Email</td><td>SMTP / SendGrid / Mailgun / Postmark / SES</td><td>Console backend is used in development.</td></tr>
+                <tr><td>Storage</td><td>Local disk / S3 + CloudFront</td><td>S3 is optional; media works locally out of the box.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="install">
+          <h2><span class="h-num">02</span> Installation</h2>
+          <p>Unzip the archive, then from its folder:</p>
+          <pre><code>python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env</code></pre>
+          <p>Edit <code>.env</code>: at minimum set <code>DJANGO_SECRET_KEY</code>, your domain and email. Then create the database and seed the original template content:</p>
+          <pre><code>python manage.py migrate
+python manage.py seed_muuse
+python manage.py runserver 127.0.0.1:8801</code></pre>
+          <div class="callout"><b>Seeding is idempotent.</b> Re-running <code>seed_muuse</code> updates instead of duplicating. Use <code>--reset</code> to wipe seeded pages and collections first, and <code>--owner-email</code>/<code>--owner-password</code> to choose the owner account.</div>
+          <p>Open <code>http://127.0.0.1:8801/</code>. The dashboard is at <code>/space/</code> and the editor at <code>/studio/</code>. If you already run another project on 8801, pass another port.</p>
+        </section>
+
+        <section id="first-run">
+          <h2><span class="h-num">03</span> First run</h2>
+          <ol>
+            <li>Change the owner password: Space → My account, or <code>/accounts/password/change/</code>.</li>
+            <li>Space → Settings → General/Branding: brand name, role, email, domain, city, availability.</li>
+            <li>Settings → Theme: colours, fonts, default mode.</li>
+            <li>Menus, menu items and social links under the Site group.</li>
+            <li>Settings → Email and Payments: add providers and keys.</li>
+            <li>Studio: open the Home page, edit the hero, publish.</li>
+            <li>Dakidarts edition only: activate the license in Space → License.</li>
+          </ol>
+          <p class="muted" style="font-size:13px">Default seeded owner: <code>admin@muuse.dev</code> / <code>muuse-admin</code> unless you passed your own. Change it immediately.</p>
+        </section>
+
+        <section id="space-tour">
+          <h2><span class="h-num">04</span> Space tour</h2>
+          <p>Space is the staff dashboard. It requires an account with dashboard access (<code>is_staff</code>). The sidebar groups every surface:</p>
+          <div class="two-col">
+            <ul>
+              <li><strong>Overview</strong> – counters, 14-day traffic, pipeline, drafts, audit feed.</li>
+              <li><strong>Analytics</strong> – 7/30/90/365-day reports, referrers, devices, countries, events.</li>
+              <li><strong>Content</strong> – pages, projects, posts, services, products, categories, tags, media, saved sections.</li>
+              <li><strong>Commerce</strong> – orders, payments, coupons, providers, webhook events.</li>
+              <li><strong>Email</strong> – subscribers, segments, templates, campaigns, providers.</li>
+              <li><strong>Operations</strong> – notifications, banners, announcements, audit log.</li>
+            </ul>
+            <ul>
+              <li><strong>Support</strong> – messages, tickets, canned responses.</li>
+              <li><strong>Services</strong> – requests, proposals, engagements, milestones, time, availability, discovery calls.</li>
+              <li><strong>People</strong> – users and roles.</li>
+              <li><strong>Site</strong> – social links, menus, menu items, redirects.</li>
+              <li><strong>Platform</strong> – settings, license, audit, view site.</li>
+            </ul>
+          </div>
+          <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list.</p>
+        </section>
+
+        <section id="studio">
+          <h2><span class="h-num">05</span> Content Studio</h2>
+          <p>Open any page in Space → Pages → edit, or go to <code>/studio/</code>. The editor is three panes:</p>
+          <ul>
+            <li><strong>Left rail</strong> – the layer list of the page. Drag to reorder, eye to hide, copy to duplicate, trash to delete. The plus opens the section library.</li>
+            <li><strong>Centre</strong> – live preview in desktop, tablet or mobile width. It renders through the same code as the public site.</li>
+            <li><strong>Right rail</strong> – settings for the selected section, generated from its schema: content fields, style (visibility, CSS class, anchor) and advanced (editor note, translations JSON).</li>
+          </ul>
+          <h3>Draft and publish</h3>
+          <p>Edits autosave into the working draft. The public site keeps serving the last published snapshot until you press <strong>Publish</strong>. Every publish creates a restorable revision (top-right history icon). Restoring a revision loads it into the draft; publish again to apply it.</p>
+          <h3>Shortcuts</h3>
+          <div class="kbd-row"><kbd>⌘/Ctrl</kbd><span>+</span><kbd>S</kbd><span>save now</span><span aria-hidden="true">/</span><kbd>⌘/Ctrl</kbd><span>+</span><kbd>Z</kbd><span>undo</span><span aria-hidden="true">/</span><kbd>⌘/Ctrl</kbd><span>+</span><kbd>⇧</kbd><span>+</span><kbd>Z</kbd><span>redo</span><span aria-hidden="true">/</span><kbd>Esc</kbd><span>close drawers</span></div>
+          <div class="callout warn"><b>Locking.</b> Opening a page locks it for 15 minutes (refreshed by a heartbeat). Another editor gets a conflict warning until the lock expires.</div>
+          <h3>Page settings</h3>
+          <p>The gear opens title, path, kind, layout, visibility, body class, SEO title/description, indexing and metadata JSON.</p>
+        </section>
+
+        <section id="blocks">
+          <h2><span class="h-num">06</span> Block library</h2>
+          <p>36 section types are registered. Each has a schema, defaults and a template. Groups: Layout, Media, Home, Collections, About, Services, Products, Social proof, Contact and Advanced.</p>
+          <div class="two-col">
+            <ul>
+              <li>Hero, page hero, section heading</li>
+              <li>Rich text, divider, spacer, CTA band</li>
+              <li>Image, gallery, video</li>
+              <li>Method accordion, project carousel, signal tabs</li>
+              <li>Project grid, journal list, services list, product grid</li>
+              <li>About split, principles grid, timeline, toolkit, now, stats</li>
+              <li>Deliverables, process steps, pricing, FAQ</li>
+              <li>Feature list, contents table, quote, testimonial, logos</li>
+              <li>Contact layout, newsletter signup</li>
+              <li>Advanced: HTML embed and JSON data (staff only, sanitised)</li>
+            </ul>
+          </div>
+          <p>Image fields store a media UUID and open the shared media picker. Repeater fields add/remove/move rows. Rich text fields use a contenteditable toolbar. All saved HTML is sanitised server-side.</p>
+        </section>
+
+        <section id="collections">
+          <h2><span class="h-num">07</span> Collections</h2>
+          <p>Four collections share one base: <strong>Projects</strong>, <strong>Journal posts</strong>, <strong>Services</strong> and <strong>Products</strong>. Each item has a slug, category, tags, cover image + alt text, rich body, gallery, links, translations JSON, metadata and the publish workflow.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Type</th><th>Archive</th><th>Extra fields</th></tr></thead>
+              <tbody>
+                <tr><td>Project</td><td><code>/projects/</code></td><td>Year, date, role, client, duration, status, stack, metrics, related</td></tr>
+                <tr><td>Post</td><td><code>/blog/</code></td><td>Date, reading time, TOC, related, comments toggle</td></tr>
+                <tr><td>Service</td><td><code>/services/</code></td><td>Engagement, from price, availability, deliverables, process, FAQs, related projects/posts</td></tr>
+                <tr><td>Product</td><td><code>/products/</code></td><td>Price, compare-at, format, license, features, contents, FAQs, download file, stock</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Categories and tags are scoped per type. Archives support <code>?q=</code>, <code>?category=</code>, <code>?tag=</code> and <code>?sort=</code> with server-side pagination. Old <code>.html</code> detail URLs still resolve; add a Redirect for any other old path.</p>
+        </section>
+
+        <section id="media">
+          <h2><span class="h-num">08</span> Media library</h2>
+          <p>Space → Media. Upload up to 20 files at once; images are processed into WebP thumbnails (320, 800, 1600 px), dimensions and a SHA-256 checksum are recorded, and duplicates can be detected by checksum.</p>
+          <ul>
+            <li>Edit title, alt text, caption, credit and folder on the asset page.</li>
+            <li>Assets still referenced anywhere cannot be deleted; the usage list shows where they are used.</li>
+            <li>Public files use S3 + CloudFront when configured; private product downloads stay on local private storage.</li>
+          </ul>
+          <pre><code># .env
+AWS_STORAGE_BUCKET_NAME=your-bucket
+AWS_ACCESS_KEY_ID=...
+AWS_SECRET_ACCESS_KEY=...
+AWS_S3_REGION_NAME=us-east-1
+AWS_CLOUDFRONT_DOMAIN=media.example.com   # optional</code></pre>
+        </section>
+
+        <section id="commerce">
+          <h2><span class="h-num">09</span> Commerce &amp; payments</h2>
+          <p>Digital products are sold from the storefront: cart (session) → checkout → order → provider → webhook → fulfilment. On a successful payment the order is marked paid, download grants are created, a receipt email is sent and both the buyer and staff are notified.</p>
+          <h3>Providers</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Provider</th><th>Webhook</th><th>Verification</th></tr></thead>
+              <tbody>
+                <tr><td>Stripe</td><td><code>/api/commerce/webhooks/stripe/</code></td><td>HMAC-SHA256 of <code>timestamp.payload</code>, 5-minute tolerance</td></tr>
+                <tr><td>PayPal</td><td><code>/api/commerce/webhooks/paypal/</code></td><td>verify-webhook-signature API</td></tr>
+                <tr><td>Flutterwave v4</td><td><code>/api/commerce/webhooks/flutterwave/</code></td><td>Signature HMAC-SHA256 (or legacy verif-hash)</td></tr>
+                <tr><td>Paystack</td><td><code>/api/commerce/webhooks/paystack/</code></td><td><code>x-paystack-signature</code> HMAC-SHA512</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Configure keys in Space → Payment providers. Secrets are encrypted at rest with your <code>SECRET_KEY</code>; environment variables are a fallback. Event payloads are stored once per event id (replay-safe).</p>
+          <div class="callout"><b>No provider configured?</b> Checkout records the order with a manual payment; mark it paid from the order page to trigger the same fulfilment path.</div>
+          <h3>Coupons &amp; downloads</h3>
+          <p>Coupons support percent or fixed discounts, date windows, usage limits and a minimum. Download grants are UUID capability links with a max-use count and optional expiry, served only for paid orders.</p>
+        </section>
+
+        <section id="newsletter">
+          <h2><span class="h-num">10</span> Newsletter &amp; Email Studio</h2>
+          <p>Subscription is double opt-in by default: the visitor submits an email, receives a confirmation link, and only confirmed subscribers receive campaigns. Every delivery is a row, so you can see exactly who got what.</p>
+          <ol>
+            <li>Space → Email providers: add SMTP or an API provider and send a test.</li>
+            <li>Email templates: write the HTML with merge variables.</li>
+            <li>Campaigns: choose an audience (all confirmed, segment, tag or language), preview, send a test to yourself, then send.</li>
+            <li>Read open and click rates on the campaign page.</li>
+          </ol>
+          <p>Merge variables: <code>{{ subscriber.name }}</code>, <code>{{ subscriber.email }}</code>, <code>{{ subscriber.language }}</code>, <code>{{ unsubscribe_url }}</code>, <code>{{ confirm_url }}</code>, <code>{{ site_url }}</code>, <code>{{ year }}</code>, <code>{{ campaign.subject }}</code>.</p>
+          <p>Opens are tracked with a 1×1 pixel and clicks through a redirect on your domain. Both are recorded as events; unique opens and clicks update campaign counters.</p>
+        </section>
+
+        <section id="services">
+          <h2><span class="h-num">11</span> Service workspace</h2>
+          <p>A full hiring pipeline:</p>
+          <ul>
+            <li>Public intake at <code>/services/request/</code> (from the contact form or a service page).</li>
+            <li><strong>Proposals</strong> – scope lines, price, validity and a UUID client link at <code>/proposal/&lt;token&gt;/</code> where the client can accept or decline.</li>
+            <li>Accepting creates an <strong>Engagement</strong> and marks the request won.</li>
+            <li><strong>Milestones</strong>, <strong>time entries</strong> and progress live in the engagement detail.</li>
+            <li><strong>Availability slots</strong> power the public booking page; booked slots create discovery calls.</li>
+          </ul>
+          <p>Space groups: service requests, proposals, engagements, milestones, time entries, availability and discovery calls.</p>
+        </section>
+
+        <section id="support">
+          <h2><span class="h-num">12</span> Support desk</h2>
+          <p>Messages from the public contact form land in Space → Messages. From a message you can reply by email, set a status or convert it into a ticket. Tickets get a human number (<code>T-2026-0001</code>), a priority-based SLA due date and a threaded conversation with internal notes that the customer never sees.</p>
+          <p>The customer portal is <code>/support/ticket/&lt;number&gt;/?email=...</code> – the email must match the ticket requester. Canned responses speed up replies.</p>
+        </section>
+
+        <section id="settings">
+          <h2><span class="h-num">13</span> Settings</h2>
+          <p>Space → Settings is tabbed:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tab</th><th>What lives there</th></tr></thead>
+              <tbody>
+                <tr><td>General</td><td>Brand name, legal name, role, tagline, intro, about</td></tr>
+                <tr><td>Branding</td><td>Logo, dark logo, favicon, social image, footer and copyright text</td></tr>
+                <tr><td>Theme</td><td>Light/dark palette, accent, fonts, radius, motion, container width, custom CSS</td></tr>
+                <tr><td>Contact</td><td>Emails, phone, WhatsApp, domain, address, city, country, timezone</td></tr>
+                <tr><td>Availability</td><td>Availability label/window, response time, calendar note</td></tr>
+                <tr><td>Commerce</td><td>Default currency and symbol</td></tr>
+                <tr><td>Email</td><td>Provider list and templates</td></tr>
+                <tr><td>Payments</td><td>Provider readiness and webhook endpoints</td></tr>
+                <tr><td>Sign-in</td><td>Google/GitHub/LinkedIn/Apple credentials</td></tr>
+                <tr><td>Security</td><td>Password, MFA, audit, team access</td></tr>
+                <tr><td>Distribution</td><td>Edition, demo/docs URLs, marketplace links</td></tr>
+                <tr><td>Maintenance</td><td>Maintenance mode, search, comments, newsletter, contact form, cookie notice, analytics switches</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="accounts">
+          <h2><span class="h-num">14</span> Accounts &amp; security</h2>
+          <p>Users sign in with email. The user model uses UUID primary keys and roles (owner, manager, editor, writer, support, customer). Dashboard access requires a staff account.</p>
+          <ul>
+            <li>Social sign-in: Google, GitHub, LinkedIn and Apple (configure in Settings → Sign-in).</li>
+            <li>Two-factor: TOTP, recovery codes and passkeys at <code>/accounts/2fa/</code>.</li>
+            <li>Sessions last 14 days; cookies are HttpOnly and SameSite=Lax. Set HTTPS in production.</li>
+            <li>Sign-in history and failed attempts are recorded; staff actions go to the audit log.</li>
+          </ul>
+          <div class="callout warn"><b>Production checklist.</b> <code>DJANGO_DEBUG=False</code>, a long unique <code>SECRET_KEY</code>, correct <code>ALLOWED_HOSTS</code> and <code>CSRF_TRUSTED_ORIGINS</code>, HTTPS, and off-site backups.</div>
+        </section>
+
+        <section id="editions">
+          <h2><span class="h-num">15</span> Editions &amp; licensing</h2>
+          <p>One codebase ships as three editions, selected by <code>MUUSE_EDITION</code> in <code>.env</code>:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Edition</th><th>Behaviour</th></tr></thead>
+              <tbody>
+                <tr><td><code>dakidarts</code></td><td>LicenseHub enforced in production. Reads stay open; writes return 402 until a signed certificate is verified for this domain. Activate in Space → License.</td></tr>
+                <tr><td><code>codester</code></td><td>No LicenseHub. The Codester marketplace license applies.</td></tr>
+                <tr><td><code>demo</code></td><td>Read-only for every user, including the owner. Intended for public preview only.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>License enforcement is never a client-side flag: the Ed25519 signature, status, expiry and domain binding are checked. The demo has no write bypass; management commands run outside the request cycle.</p>
+        </section>
+
+        <section id="deployment">
+          <h2><span class="h-num">16</span> Deployment</h2>
+          <p>Production runs Gunicorn behind Nginx. Example files are in <code>deploy/</code>.</p>
+          <pre><code># .env (production)
+DJANGO_DEBUG=False
+DJANGO_SECRET_KEY=long-random-value
+DJANGO_ALLOWED_HOSTS=your-domain.com
+DJANGO_CSRF_TRUSTED_ORIGINS=https://your-domain.com
+POSTGRES_DB=muuse
+POSTGRES_USER=muuse
+POSTGRES_PASSWORD=...
+
+python manage.py migrate
+python manage.py collectstatic --noinput
+gunicorn config.wsgi:application -c deploy/gunicorn.conf.py</code></pre>
+          <ul>
+            <li>Install the systemd unit from <code>deploy/muuse.service</code> and set the working directory.</li>
+            <li>Use the Nginx server blocks in <code>deploy/nginx.conf</code> for static/media and proxying.</li>
+            <li>Schedule <code>deploy/backup.sh</code> for database and media backups.</li>
+            <li>Health check: <code>/health/</code> returns JSON with database status.</li>
+          </ul>
+        </section>
+
+        <section id="troubleshooting">
+          <h2><span class="h-num">17</span> Troubleshooting</h2>
+          <h3>The site shows no content after a fresh install</h3>
+          <p>You have not seeded yet. Run <code>python manage.py seed_muuse</code>, or create pages and collection items in Space.</p>
+          <h3>Styles or images 404</h3>
+          <p>Run <code>python manage.py collectstatic</code> and check <code>STATIC_URL</code>/<code>MEDIA_URL</code> plus your web server aliases.</p>
+          <h3>Login redirects forever</h3>
+          <p>Check <code>ALLOWED_HOSTS</code> and <code>CSRF_TRUSTED_ORIGINS</code>; behind HTTPS also make sure the proxy sets <code>X-Forwarded-Proto</code>.</p>
+          <h3>Writes return 402</h3>
+          <p>The Dakidarts edition is waiting for a verified license. Open Space → License, activate with your key, or check the domain binding. Reads are intentionally left open.</p>
+          <h3>Webhooks are rejected</h3>
+          <p>Verify the webhook signing secret matches the provider dashboard, and that the full raw payload reaches Django (Nginx must not rewrite the body).</p>
+          <h3>Emails do not arrive</h3>
+          <p>Send a test from the provider page; in development the console backend prints emails to the terminal instead of sending them.</p>
+          <h3>Translations missing</h3>
+          <p>Run <code>compilemessages</code> after editing <code>.po</code> files. Missing entries fall back to English.</p>
+        </section>
+
+        <section id="faq">
+          <h2><span class="h-num">18</span> FAQ</h2>
+          <h3>Do I need Node or a frontend build?</h3>
+          <p>No. The shipped site is plain HTML/CSS/JS served by Django. Node is only used by the optional seed exporter.</p>
+          <h3>Can I use one license for several sites?</h3>
+          <p>No. One license covers one production installation; see <code>LICENSE.md</code> in the archive.</p>
+          <h3>Can I remove "MUUSE" from the site?</h3>
+          <p>Yes - that is the point of SiteSettings. Change the brand name, logo, contacts and theme in Space.</p>
+          <h3>Is the demo editable?</h3>
+          <p>No. The public demo is read-only for everyone by design.</p>
+          <h3>Where are customer details stored?</h3>
+          <p>In your own database. Provider secrets are encrypted with your <code>SECRET_KEY</code>; analytics hashes IP addresses when anonymising is enabled.</p>
+          <h3>Does it support Arabic?</h3>
+          <p>Yes: AR is one of the six languages and the interface switches to RTL.</p>
+          <h3>Something is broken. What do I send?</h3>
+          <p>Write to <a href="mailto:support@muuse.dev">support@muuse.dev</a> with the version, edition, steps to reproduce and any traceback from the terminal or Space.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="docs-footer shell">
+    <div class="footer-grid">
+      <div class="footer-col"><p>Documentation</p><a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a></div>
+      <div class="footer-col"><p>Product</p><a href="https://muuse-plexus.dakidarts.com" target="_blank" rel="noopener">Live demo</a><a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a><a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a></div>
+      <div class="footer-col"><p>Dakidarts®</p><a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a><a href="mailto:support@muuse.dev">support@muuse.dev</a></div>
+    </div>
+    <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.0.0</span><a href="#top">BACK TO TOP</a></div>
+  </footer>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

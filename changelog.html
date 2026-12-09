@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog // MUUSE Documentation</title>
+  <meta name="description" content="MUUSE release notes and changelog.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body id="top">
+  <header class="docs-hud">
+    <a class="hud-brand" href="index.html">MUUSE<span>//</span>DOCS</a>
+    <nav class="hud-nav" data-hud-nav aria-label="Documentation">
+      <a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html" class="is-active">Changelog</a><a href="https://muuse-plexus.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
+    </nav>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.0.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
+  </header>
+
+  <main class="page shell" style="padding-top:calc(var(--hud) + 48px);padding-bottom:60px">
+    <p class="eyebrow">RELEASES <b>//</b> CHANGELOG</p>
+    <h1 class="hero-title" style="font-size:clamp(32px,4.6vw,60px)">Release notes.</h1>
+    <p class="lede" style="margin-bottom:36px">Version history for MUUSE. Newest first.</p>
+
+    <article class="frame" style="padding:clamp(20px,3vw,34px);margin-bottom:18px">
+      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px">
+        <h2 style="margin:0;font-size:24px">1.0.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// INITIAL RELEASE</span></h2>
+        <span class="chip chip-accent">STABLE</span>
+      </div>
+      <h3>Platform</h3>
+      <ul class="muted">
+        <li>Django 5.2 backend with UUID4 primary keys on every model.</li>
+        <li>Dynamic SiteSettings branding and ThemeSettings design tokens with light/dark palettes.</li>
+        <li>Six languages: English, French, Spanish, German, Portuguese and Arabic (RTL).</li>
+      </ul>
+      <h3>Content Studio</h3>
+      <ul class="muted">
+        <li>36 registered blocks with schema-driven inspector forms.</li>
+        <li>Draft/publish snapshots, revision history, editor locking, drag ordering, undo/redo, device preview and per-block translations.</li>
+        <li>Saved sections (block presets) and a shared media picker.</li>
+      </ul>
+      <h3>Space</h3>
+      <ul class="muted">
+        <li>Overview, analytics, 30+ paginated resources, tabbed settings, media library, license, audit log.</li>
+        <li>Dashboard framework re-skinned in MUUSE colours; full dark and light mode.</li>
+      </ul>
+      <h3>Business</h3>
+      <ul class="muted">
+        <li>Commerce with Stripe, PayPal, Flutterwave v4 and Paystack clients, signed webhooks, coupons and secure downloads.</li>
+        <li>Email Studio: subscribers, segments, templates, campaigns, deliveries, events and five provider types.</li>
+        <li>Service workspace: requests, proposals with client acceptance, engagements, milestones, time, availability and calls.</li>
+        <li>Support desk with contact intake, tickets, threads, canned responses, SLA and a customer portal.</li>
+        <li>Banners, notifications, first-party analytics and a full audit log.</li>
+      </ul>
+      <h3>Distribution</h3>
+      <ul class="muted">
+        <li>Dakidarts, Codester and demo editions from one tree.</li>
+        <li>LicenseHub certificate verification for the Dakidarts edition; read-only demo enforcement.</li>
+        <li>Deployment assets for Gunicorn, systemd and Nginx.</li>
+      </ul>
+    </article>
+
+    <div class="callout"><b>Updating.</b> Keep a backup, replace the source files, run <code>pip install -r requirements.txt</code>, <code>python manage.py migrate</code>, <code>python manage.py collectstatic</code>, then restart the app server.</div>
+  </main>
+
+  <footer class="docs-footer shell">
+    <div class="footer-grid">
+      <div class="footer-col"><p>Documentation</p><a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a></div>
+      <div class="footer-col"><p>Product</p><a href="https://muuse-plexus.dakidarts.com" target="_blank" rel="noopener">Live demo</a><a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a><a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a></div>
+      <div class="footer-col"><p>Dakidarts®</p><a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a><a href="mailto:support@muuse.dev">support@muuse.dev</a></div>
+    </div>
+    <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.0.0</span><a href="#top">BACK TO TOP</a></div>
+  </footer>
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>
