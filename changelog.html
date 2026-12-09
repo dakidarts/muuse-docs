@@ -16,7 +16,7 @@
     <nav class="hud-nav" data-hud-nav aria-label="Documentation">
       <a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html" class="is-active">Changelog</a><a href="https://muuse-plexus.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
     </nav>
-    <div class="hud-meta"><span class="chip chip-accent">V 1.0.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.1.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
   </header>
 
   <main class="page shell" style="padding-top:calc(var(--hud) + 48px);padding-bottom:60px">
@@ -24,10 +24,45 @@
     <h1 class="hero-title" style="font-size:clamp(32px,4.6vw,60px)">Release notes.</h1>
     <p class="lede" style="margin-bottom:36px">Version history for MUUSE. Newest first.</p>
 
+    <article class="frame" style="padding:clamp(20px,3vw,34px);margin-bottom:18px;border-color:var(--accent)">
+      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px">
+        <h2 style="margin:0;font-size:24px">1.1.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// OPERATIONS EXPANSION</span></h2>
+        <span class="chip chip-accent">CURRENT</span>
+      </div>
+      <h3>Email &amp; communication</h3>
+      <ul class="muted">
+        <li>One transactional mail service with a searchable Email log in Space. Receipts, contact acknowledgements, ticket replies, proposals, invitations, booking confirmations, surveys and staff digests share it.</li>
+        <li>Staff notification digests: unread items are emailed once and marked only after delivery succeeds.</li>
+      </ul>
+      <h3>Operations</h3>
+      <ul class="muted">
+        <li>Scheduled publishing for pages, collection items and campaigns via <code>manage.py publish_scheduled</code>.</li>
+        <li>Bulk actions and CSV export on every Space list (credentials excluded, spreadsheet-safe).</li>
+        <li>SLA watch, licence revalidation and analytics snapshots - all scheduled jobs documented in the manual.</li>
+      </ul>
+      <h3>Commerce &amp; support</h3>
+      <ul class="muted">
+        <li>Private order pages, order and licence lookup, printable invoices, licence keys at fulfilment and webhook replay from Space.</li>
+        <li>Satisfaction surveys when a ticket is resolved, with an email-guarded customer portal.</li>
+        <li>Moderated journal comments behind a global switch and a per-post flag.</li>
+      </ul>
+      <h3>Studio, media &amp; analytics</h3>
+      <ul class="muted">
+        <li>Shareable signed draft preview links from the Studio topbar.</li>
+        <li>Media usage tracking, duplicate detection, in-place file replacement and the <code>media_audit</code> command.</li>
+        <li>UTM campaign attribution, hardened event intake, client-side outbound tracking and daily snapshots.</li>
+      </ul>
+      <h3>Team</h3>
+      <ul class="muted">
+        <li>Emailed team invitations (single use, seven days) and sign-out-everywhere.</li>
+        <li>Hand-written translations expanded to 296 strings per language across the five catalogues.</li>
+      </ul>
+    </article>
+
     <article class="frame" style="padding:clamp(20px,3vw,34px);margin-bottom:18px">
       <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px">
         <h2 style="margin:0;font-size:24px">1.0.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// INITIAL RELEASE</span></h2>
-        <span class="chip chip-accent">STABLE</span>
+        <span class="chip">BASELINE</span>
       </div>
       <h3>Platform</h3>
       <ul class="muted">
@@ -72,7 +107,7 @@
       <div class="footer-col"><p>Dakidarts®</p><a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a><a href="mailto:support@muuse.dev">support@muuse.dev</a></div>
     </div>
     <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
-    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.0.0</span><a href="#top">BACK TO TOP</a></div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.1.0</span><a href="#top">BACK TO TOP</a></div>
   </footer>
   <script src="assets/js/docs.js"></script>
 </body>
