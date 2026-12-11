@@ -119,7 +119,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
             </ul>
           </div>
           <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list.</p>
-          <p>Every list can be exported to CSV with the current search/filters applied, and rows can be selected for a bulk export or delete. Credentials and capability tokens are never included in an export, and cells that could be read as spreadsheet formulas are neutralised.</p>
+          <p>Every list can be exported to CSV with the current search/filters applied, and rows can be selected for a bulk export or delete. Credentials and capability tokens are never included in an export, and cells that could be read as spreadsheet formulas are neutralised. The custom lists export the same way: the media library, the refund requests page and a subscriber's timeline.</p>
           <p>Saved filters: once a search, status, date or amount range is set on a list, name it with <em>Save filters</em> and it appears as a chip above the list - one click restores it, the x removes it. Filters are private to the staff member who saved them, and the same row exists on the media library, the campaign recipients table, a subscriber's deliveries, the order timeline, the audit log and the dashboard-wide search.</p>
           <p>Sidebar badges: a small count beside a sidebar entry means something needs you, and each count links to the matching filtered list:</p>
           <div class="two-col">
@@ -201,6 +201,8 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
           <p>Space → Media. Upload up to 20 files at once; images are processed into WebP thumbnails (320, 800, 1600 px), dimensions and a SHA-256 checksum are recorded, and duplicates can be detected by checksum.</p>
           <ul>
             <li>Edit title, alt text, caption, credit and folder on the asset page.</li>
+            <li>Select files for bulk actions: favourite, move to a folder, archive, download as a zip, or delete unused ones.</li>
+            <li>The archived shelf (Media → Archived) offers restore and move-to-folder plus the same zip download; Export CSV writes the current filtered list in both views.</li>
             <li>Assets still referenced anywhere cannot be deleted; the usage list shows where they are used.</li>
             <li>Public files use S3 + CloudFront when configured; private product downloads stay on local private storage.</li>
           </ul>
