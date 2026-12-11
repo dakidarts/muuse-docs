@@ -106,7 +106,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
               <li><strong>Overview</strong> – counters, 14-day traffic, pipeline, drafts, audit feed.</li>
               <li><strong>Analytics</strong> – 7/30/90/365-day reports, referrers, devices, countries, events.</li>
               <li><strong>Content</strong> – pages, projects, posts, services, products, categories, tags, media, saved sections.</li>
-              <li><strong>Commerce</strong> – orders, payments, coupons, providers, webhook events.</li>
+              <li><strong>Commerce</strong> – orders, refunds, refund requests, payments, coupons, providers, webhook events.</li>
               <li><strong>Email</strong> – subscribers, segments, templates, campaigns, providers.</li>
               <li><strong>Operations</strong> – notifications, banners, announcements, audit log.</li>
             </ul>
@@ -120,6 +120,8 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
           </div>
           <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list.</p>
           <p>Every list can be exported to CSV with the current search/filters applied, and rows can be selected for a bulk export or delete. Credentials and capability tokens are never included in an export, and cells that could be read as spreadsheet formulas are neutralised.</p>
+          <p>Saved filters: once a search, status, date or amount range is set on a list, name it with <em>Save filters</em> and it appears as a chip above the list - one click restores it, the x removes it. Filters are private to the staff member who saved them, and the same row exists on the media library, the campaign recipients table, a subscriber's deliveries, the order timeline, the audit log and the dashboard-wide search.</p>
+          <p>Refunds: <em>Space → Refunds</em> lists every refund across orders with amount, reason, status and who processed it, sortable by date or amount. <em>Refund requests</em> (linked from that list and from the sidebar badge) is the triage page: each customer ask shows its reason and order, pending ones first, with <em>Approve and refund</em> or <em>Decline</em> and an optional answer that is emailed to the customer.</p>
         </section>
 
         <section id="studio">
