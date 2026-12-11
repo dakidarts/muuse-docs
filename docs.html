@@ -155,6 +155,8 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
           <p>The link icon in the topbar copies a signed preview URL. Anyone with it can read the current draft for seven days - no account, no editing - with a visible PREVIEW banner and <code>noindex</code>. The real page still 404s for the public until you publish.</p>
           <h3>Schedule a publish</h3>
           <p>Set a page's status to Scheduled with a future date in Space, and <code>manage.py publish_scheduled</code> publishes the working draft at that time (with a revision, exactly like the Publish button). Collection items and newsletter campaigns use the same command.</p>
+          <h3>Saved filters</h3>
+          <p>The page picker in the topbar, the section library and the media picker all share one filter row: type to narrow, pick a status or kind, then use the bookmark button to name the combination. A named filter appears in the select and restores the whole search in one click; the x beside it deletes it. Filters are private to the staff member who saved them.</p>
           <h3>Page settings</h3>
           <p>The gear opens title, path, kind, layout, visibility, body class, SEO title/description, indexing and metadata JSON.</p>
         </section>
