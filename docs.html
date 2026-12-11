@@ -108,7 +108,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
               <li><strong>Content</strong> – pages, projects, posts, services, products, categories, tags, media, saved sections.</li>
               <li><strong>Commerce</strong> – orders, refunds, refund requests, payments, coupons, providers, webhook events.</li>
               <li><strong>Email</strong> – subscribers, segments, templates, campaigns, providers.</li>
-              <li><strong>Operations</strong> – notifications, banners, announcements, audit log.</li>
+              <li><strong>Operations</strong> – notifications, banners (with a targeting check), announcements, audit log.</li>
             </ul>
             <ul>
               <li><strong>Support</strong> – messages, tickets, canned responses.</li>
@@ -118,7 +118,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
               <li><strong>Platform</strong> – settings, license, audit, view site.</li>
             </ul>
           </div>
-          <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list.</p>
+          <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list: the audit log filters by action, staff member, target type and date; the email log by status, template and date; notifications by read state, level, kind and free text.</p>
           <p>Every list can be exported to CSV with the current search/filters applied, and rows can be selected for a bulk export or delete. Credentials and capability tokens are never included in an export, and cells that could be read as spreadsheet formulas are neutralised. The custom lists export the same way: the media library, the refund requests page and a subscriber's timeline.</p>
           <p>Saved filters: once a search, status, date or amount range is set on a list, name it with <em>Save filters</em> and it appears as a chip above the list - one click restores it, the x removes it. Filters are private to the staff member who saved them, and the same row exists on the media library, the campaign recipients table, a subscriber's deliveries, the order timeline, the audit log and the dashboard-wide search.</p>
           <p>Sidebar badges: a small count beside a sidebar entry means something needs you, and each count links to the matching filtered list:</p>
@@ -131,6 +131,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
             <ul>
               <li><strong>Service requests</strong> – untouched requests and the whole open pipeline.</li>
               <li><strong>Banners</strong> – scheduled (start date ahead) and expired (end date passed) banners.</li>
+              <li><strong>Banner targeting</strong> – from the Banners list, enter a path, language and device and the page shows which active banners a visitor would see - and which dimension skips the rest.</li>
               <li><strong>Refunds</strong> – pending refund asks and refunded orders.</li>
             </ul>
           </div>
