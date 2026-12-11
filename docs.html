@@ -205,6 +205,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
             <li>Edit title, alt text, caption, credit and folder on the asset page.</li>
             <li>Select files for bulk actions: favourite, move to a folder, archive, download as a zip, or delete unused ones.</li>
             <li>The archived shelf (Media → Archived) offers restore and move-to-folder plus the same zip download; Export CSV writes the current filtered list in both views.</li>
+            <li>The picker (opened from any image field) offers the library's filters - search, kind, folder, archived, favourites, sort, upload date and size range - with its own saved filters, and archived assets can be restored or downloaded from it.</li>
             <li>Assets still referenced anywhere cannot be deleted; the usage list shows where they are used.</li>
             <li>Public files use S3 + CloudFront when configured; private product downloads stay on local private storage.</li>
           </ul>
@@ -254,6 +255,7 @@ AWS_CLOUDFRONT_DOMAIN=media.example.com   # optional</code></pre>
             <li>Campaigns: choose an audience (all confirmed, segment, tag or language), preview, send a test to yourself, then send.</li>
             <li>Read open and click rates on the campaign page.</li>
           </ol>
+          <p>Before sending, the campaigns toolbar's <strong>Audience preview</strong> shows how many confirmed subscribers the chosen audience (all, segment, tag or language) would reach - it uses the same matching as the send itself.</p>
           <p>Merge variables: <code>{{ subscriber.name }}</code>, <code>{{ subscriber.email }}</code>, <code>{{ subscriber.language }}</code>, <code>{{ unsubscribe_url }}</code>, <code>{{ confirm_url }}</code>, <code>{{ site_url }}</code>, <code>{{ year }}</code>, <code>{{ campaign.subject }}</code>.</p>
           <h3>Import a list</h3>
           <p>Space → Subscribers → Import CSV takes a file with an <code>email</code> column and optional <code>name</code>, <code>language</code>, <code>status</code> and <code>tags</code> (comma or semicolon). Existing addresses are updated - never duplicated or downgraded - invalid rows are reported, and nothing is ever deleted by an import. Use the list's Export CSV for a backup in the same shape.</p>
