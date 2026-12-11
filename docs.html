@@ -368,6 +368,22 @@ gunicorn config.wsgi:application -c deploy/gunicorn.conf.py</code></pre>
           <p>Check <code>ALLOWED_HOSTS</code> and <code>CSRF_TRUSTED_ORIGINS</code>; behind HTTPS also make sure the proxy sets <code>X-Forwarded-Proto</code>.</p>
           <h3>Writes return 402</h3>
           <p>The Dakidarts edition is waiting for a verified license. Open Space → License, activate with your key, or check the domain binding. Reads are intentionally left open.</p>
+          <h3>Too many requests (429)</h3>
+          <p>Public forms are rate-limited per IP so nobody can guess order numbers, coupon codes or ticket access in bulk. The page (or JSON answer) says how many seconds to wait; the limit resets after its window. If a real customer hits one, wait it out and retry - nothing was lost.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Action</th><th>Limit</th><th>Window</th></tr></thead>
+              <tbody>
+                <tr><td>Contact form, service request, booking</td><td>5 each</td><td>1 hour</td></tr>
+                <tr><td>Newsletter subscribe / resend confirmation</td><td>8 / 3</td><td>1 hour</td></tr>
+                <tr><td>Order lookup / receipt resend</td><td>8 / 3</td><td>10 minutes</td></tr>
+                <tr><td>Ticket portal reads / replies</td><td>30 / 6</td><td>10 minutes</td></tr>
+                <tr><td>Coupon attempts / checkout</td><td>10 / 20</td><td>10 minutes</td></tr>
+                <tr><td>Proposal accept or decline</td><td>10</td><td>10 minutes</td></tr>
+                <tr><td>Analytics event intake</td><td>120</td><td>1 hour</td></tr>
+              </tbody>
+            </table>
+          </div>
           <h3>Webhooks are rejected</h3>
           <p>Verify the webhook signing secret matches the provider dashboard, and that the full raw payload reaches Django (Nginx must not rewrite the body).</p>
           <h3>Emails do not arrive</h3>
