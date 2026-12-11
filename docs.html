@@ -121,6 +121,20 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
           <p>Lists always paginate (12 rows by default) and show a thumbnail for rows with images or a Bootstrap icon for the rest. Use the toolbar search, filters and sort on any list.</p>
           <p>Every list can be exported to CSV with the current search/filters applied, and rows can be selected for a bulk export or delete. Credentials and capability tokens are never included in an export, and cells that could be read as spreadsheet formulas are neutralised.</p>
           <p>Saved filters: once a search, status, date or amount range is set on a list, name it with <em>Save filters</em> and it appears as a chip above the list - one click restores it, the x removes it. Filters are private to the staff member who saved them, and the same row exists on the media library, the campaign recipients table, a subscriber's deliveries, the order timeline, the audit log and the dashboard-wide search.</p>
+          <p>Sidebar badges: a small count beside a sidebar entry means something needs you, and each count links to the matching filtered list:</p>
+          <div class="two-col">
+            <ul>
+              <li><strong>Notifications</strong> – unread notifications.</li>
+              <li><strong>Tickets</strong> – overdue tickets (past their due date, not resolved) and threads waiting on the customer.</li>
+              <li><strong>Messages</strong> – new contact messages and ones read but not answered.</li>
+            </ul>
+            <ul>
+              <li><strong>Service requests</strong> – untouched requests and the whole open pipeline.</li>
+              <li><strong>Banners</strong> – scheduled (start date ahead) and expired (end date passed) banners.</li>
+              <li><strong>Refunds</strong> – pending refund asks and refunded orders.</li>
+            </ul>
+          </div>
+          <p>The brighter count is the one that needs action first; the muted one is context. Badges are cached for a few seconds and refresh as soon as the rows behind them change.</p>
           <p>Refunds: <em>Space → Refunds</em> lists every refund across orders with amount, reason, status and who processed it, sortable by date or amount. <em>Refund requests</em> (linked from that list and from the sidebar badge) is the triage page: each customer ask shows its reason and order, pending ones first, with <em>Approve and refund</em> or <em>Decline</em> and an optional answer that is emailed to the customer.</p>
         </section>
 
