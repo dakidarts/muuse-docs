@@ -4,107 +4,181 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Features // MUUSE Documentation</title>
-  <meta name="description" content="Every system in MUUSE: Content Studio, collections, media, commerce, services, newsletter, support, analytics, accounts and licensing.">
+  <meta name="description" content="Every system in MUUSE: Content Studio, Email Studio, Banner Studio, Media library with S3 + CloudFront, commerce, services, support, search, analytics, accounts and licensing.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#030508">
+  <link rel="canonical" href="https://muuse.dakidarts.com/features.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MUUSE Documentation">
+  <meta property="og:title" content="Features // MUUSE Documentation">
+  <meta property="og:description" content="Every system in MUUSE: Content Studio, Email Studio, Banner Studio, Media library with S3 + CloudFront, commerce, services, support, search, analytics, accounts and licensing.">
+  <meta property="og:url" content="https://muuse.dakidarts.com/features.html">
+  <meta property="og:image" content="https://muuse.dakidarts.com/assets/img/studio-seo.jpeg">
+  <meta property="og:image:alt" content="MUUSE features screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Features // MUUSE Documentation">
+  <meta name="twitter:description" content="Every system in MUUSE: Content Studio, Email Studio, Banner Studio, Media library with S3 + CloudFront, commerce, services, support, search, analytics, accounts and licensing.">
+  <meta name="twitter:image" content="https://muuse.dakidarts.com/assets/img/studio-seo.jpeg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/docs.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://muuse.dakidarts.com/#organization", "name": "Dakidarts", "url": "https://dakidarts.com", "logo": "https://muuse.dakidarts.com/assets/img/logo.svg"}, {"@type": "WebSite", "@id": "https://muuse.dakidarts.com/#website", "name": "MUUSE Documentation", "url": "https://muuse.dakidarts.com/", "publisher": {"@id": "https://muuse.dakidarts.com/#organization"}, "inLanguage": "en"}, {"@type": "WebPage", "name": "Features // MUUSE Documentation", "description": "Every system in MUUSE: Content Studio, Email Studio, Banner Studio, Media library with S3 + CloudFront, commerce, services, support, search, analytics, accounts and licensing.", "url": "https://muuse.dakidarts.com/features.html", "isPartOf": {"@id": "https://muuse.dakidarts.com/#website"}, "about": {"@type": "SoftwareApplication", "name": "MUUSE", "softwareVersion": "1.2.0", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}, "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://muuse.dakidarts.com/"}, {"@type": "ListItem", "position": 2, "name": "Features", "item": "https://muuse.dakidarts.com/features.html"}]}]}</script>
 </head>
 <body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="docs-hud">
-    <a class="hud-brand" href="index.html">MUUSE<span>//</span>DOCS</a>
-    <nav class="hud-nav" data-hud-nav aria-label="Documentation">
-      <a href="index.html">Overview</a>
-      <a href="features.html" class="is-active">Features</a>
-      <a href="docs.html">Manual</a>
-      <a href="changelog.html">Changelog</a>
-      <a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
-    </nav>
-    <div class="hud-meta"><span class="chip chip-accent">V 1.1.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
+    <a class="hud-brand" href="index.html" aria-label="MUUSE documentation home"><span class="hud-mark" aria-hidden="true">M<span>//</span></span><span class="hud-label">MUUSE<span>//</span>DOCS</span></a>
+    <nav class="hud-nav" data-hud-nav aria-label="Documentation"><a href="index.html">Overview</a><a href="features.html" class="is-active" aria-current="page">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a></nav>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.2.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
+
     <section class="hero shell">
       <p class="eyebrow">CAPABILITIES <b>//</b> FEATURE CATALOG</p>
       <h1 class="hero-title" style="max-width:16ch">Every system, <em>wired.</em></h1>
       <p class="lede">No mock screens, no placeholder buttons. Each entry below is backed by Django models, a dashboard surface, telemetry and tests in the shipped source.</p>
     </section>
 
-    <section class="section shell">
+    <section class="section shell" id="public">
       <div class="section-head">
         <div><p class="eyebrow">PUBLIC SITE <b>//</b> THE FACE</p><h2>Designed, dynamic, fast.</h2></div>
         <p>The instrument-panel design system with branding, colours, fonts and navigation all editable from the database.</p>
       </div>
-      <div class="gallery">
-        <button class="shot reveal" type="button" data-label="HOME // VIRTUAL SCROLL"><img src="assets/img/home.jpeg" alt="MUUSE home page with HUD, hero title and portrait" loading="lazy"><figcaption><span><b>HOME</b> // HERO</span><span>01</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="PROJECTS // ARCHIVE"><img src="assets/img/projects.jpeg" alt="Projects archive with filters, sort toolbar and project cards" loading="lazy"><figcaption><span><b>PROJECTS</b> // ARCHIVE</span><span>02</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="PROJECT // DETAIL"><img src="assets/img/project-detail.jpeg" alt="Project detail page with case file metadata, cover image and long-form prose" loading="lazy"><figcaption><span><b>PROJECT</b> // DETAIL</span><span>03</span></figcaption></button>
+      <div class="gallery gallery-3">
+        <button class="shot reveal " type="button" data-label="HOME // HERO"><img src="assets/img/home.jpeg" alt="MUUSE public home page with HUD frame, typographic hero and portrait" loading="lazy" width="1600" height="1000"><figcaption><span><b>HOME</b> // HERO</span><span>01</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="PROJECTS // ARCHIVE"><img src="assets/img/projects.jpeg" alt="Projects archive with filters, sort toolbar and project cards" loading="lazy" width="1600" height="1000"><figcaption><span><b>PROJECTS</b> // ARCHIVE</span><span>02</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="PROJECT // DETAIL"><img src="assets/img/project-detail.jpeg" alt="Project detail page with case file metadata, cover image and long-form prose" loading="lazy" width="1600" height="1000"><figcaption><span><b>PROJECT</b> // DETAIL</span><span>03</span></figcaption></button>
       </div>
       <div class="grid grid-3" style="margin-top:22px">
         <article class="cell feature"><span class="num">A-01</span><h3>Dynamic branding</h3><p>Name, role, email, phone, address, social handles, logos and favicons live in SiteSettings - never in templates.</p></article>
-        <article class="cell feature"><span class="num">A-02</span><h3>Theme tokens</h3><p>Colour palettes for light and dark, display and body fonts, radius and motion are emitted as CSS variables from ThemeSettings.</p></article>
+        <article class="cell feature"><span class="num">A-02</span><h3>Theme tokens</h3><p>Colour palettes for light and dark, display and body fonts, radius and motion are emitted as CSS variables from ThemeSettings. Wide RGBA colour values are accepted everywhere.</p></article>
         <article class="cell feature"><span class="num">A-03</span><h3>Four collections</h3><p>Projects, Journal posts, Services and Products share one content base with translations, galleries, metrics and taxonomies.</p></article>
-        <article class="cell feature"><span class="num">A-04</span><h3>Archives &amp; taxonomy</h3><p>Server-side search, category/tag filters, sorting and pagination. Legacy <code>.html</code> URLs keep working.</p></article>
-        <article class="cell feature"><span class="num">A-05</span><h3>SEO plumbing</h3><p>Canonical URLs, Open Graph, JSON-LD, dynamic sitemap, robots.txt and an RSS feed generated from published posts.</p></article>
-        <article class="cell feature"><span class="num">A-06</span><h3>Search</h3><p>One ranked search across pages, projects, posts, services, products, media and (for staff) tickets.</p></article>
+        <article class="cell feature"><span class="num">A-04</span><h3>Archives &amp; taxonomy</h3><p>Server-side filtering, sorting and pagination. Categories and tags nest, carry aliases and merge without breaking old links.</p></article>
+        <article class="cell feature"><span class="num">A-05</span><h3>SEO plumbing</h3><p>Canonical URLs, per-page Open Graph image, custom CSS, JSON-LD, dynamic sitemap, robots.txt and an RSS feed sourced from published posts.</p></article>
+        <article class="cell feature"><span class="num">A-06</span><h3>Search</h3><p>Ranked search across pages, projects, posts, services and products with type filters, suggestions and typo tolerance. Private media and unpublished titles are never exposed.</p></article>
       </div>
     </section>
 
-    <section class="section shell">
+    <section class="section shell" id="studio">
       <div class="section-head">
         <div><p class="eyebrow">CONTENT STUDIO <b>//</b> THE EDITOR</p><h2>Shopify-grade, for pages.</h2></div>
-        <p>Every template previews live in the section library, with draft blocks, publish snapshots, revision history, locks, undo/redo, translations and a schema-driven inspector.</p>
+        <p>Every template previews live in the section library, with draft blocks, publish snapshots, revision history, locks, undo/redo, translations, page SEO and a schema-driven inspector.</p>
       </div>
-      <div class="gallery">
-        <button class="shot reveal" type="button" data-label="STUDIO // THREE-PANE EDITOR" style="grid-column:1/-1"><img src="assets/img/studio.jpeg" alt="Content Studio with layers, live preview and inspector" loading="lazy"><figcaption><span><b>STUDIO</b> // THREE-PANE EDITOR</span><span>04</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="STUDIO // SECTION LIBRARY" style="grid-column:1/-1"><img src="assets/img/studio-library.jpeg" alt="Add-section modal with every template rendered as a live preview" loading="lazy"><figcaption><span><b>STUDIO</b> // SECTION LIBRARY</span><span>04B</span></figcaption></button>
+      <div class="gallery gallery-3">
+        <button class="shot reveal " type="button" data-label="STUDIO // THREE-PANE EDITOR"><img src="assets/img/studio.jpeg" alt="Content Studio with layers, live preview and inspector" loading="lazy" width="1600" height="1000"><figcaption><span><b>STUDIO</b> // THREE-PANE EDITOR</span><span>04</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="STUDIO // SEO PANEL"><img src="assets/img/studio-seo.jpeg" alt="Content Studio SEO rail with title, description, canonical URL and social image controls" loading="lazy" width="1600" height="1000"><figcaption><span><b>STUDIO</b> // SEO PANEL</span><span>05</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="STUDIO // SECTION LIBRARY"><img src="assets/img/studio-library.jpeg" alt="Add-section modal with every template rendered as a live preview" loading="lazy" width="1600" height="1000"><figcaption><span><b>STUDIO</b> // SECTION LIBRARY</span><span>06</span></figcaption></button>
       </div>
-      <div class="grid grid-3" style="margin-top:22px">
-        <article class="cell feature"><span class="num">B-01</span><h3>36 block types</h3><p>Heroes, rich text, galleries, carousels, pricing, FAQs, contact, newsletter, collection grids and more - each with a JSON schema.</p></article>
-        <article class="cell feature"><span class="num">B-02</span><h3>Draft &amp; publish</h3><p>The Studio edits the working draft. Public pages read the published snapshot until you press Publish - which also writes a revision.</p></article>
-        <article class="cell feature"><span class="num">B-03</span><h3>Revisions &amp; locks</h3><p>Every publish is restorable. A 15-minute editor lock with heartbeats prevents two people overwriting each other.</p></article>
-        <article class="cell feature"><span class="num">B-04</span><h3>Device preview</h3><p>Desktop, tablet and mobile widths in the centre pane, rendered by the same server renderer as the live site.</p></article>
-        <article class="cell feature"><span class="num">B-05</span><h3>Language mode</h3><p>Switch the inspector into FR, ES, DE, PT or AR and write per-block translation overrides.</p></article>
-        <article class="cell feature"><span class="num">B-06</span><h3>Saved sections</h3><p>Store any configured block as a reusable preset and drop it into another page.</p></article>
+      <div class="grid grid-4" style="margin-top:22px">
+        <article class="cell feature"><span class="num">B-01</span><h3>36 block types</h3><p>Heroes, rich text, galleries, carousels, pricing, FAQs, contact, newsletter, collection grids and more - each with a JSON schema and server-side HTML sanitisation.</p></article>
+        <article class="cell feature"><span class="num">B-02</span><h3>Draft &amp; publish</h3><p>The Studio edits the working draft. Public pages read the published snapshot until you press Publish - which also writes a restorable revision.</p></article>
+        <article class="cell feature"><span class="num">B-03</span><h3>Revisions, locks, import</h3><p>Every publish is restorable. A 15-minute editor lock with heartbeats prevents collisions; JSON export, import and duplicate live in the Settings rail.</p></article>
+        <article class="cell feature"><span class="num">B-04</span><h3>Left-rail panels</h3><p>Sections lists every block; SEO edits page-level search and social metadata; History browses revisions; Settings handles schedule, duplicate and import/export.</p></article>
+        <article class="cell feature"><span class="num">B-05</span><h3>Page SEO end to end</h3><p>SEO title and description with counters, canonical override, OG image picked from the media library, noindex, sitemap/search switches, require-login and page custom CSS.</p></article>
+        <article class="cell feature"><span class="num">B-06</span><h3>Language mode</h3><p>Switch the inspector into FR, ES, DE, PT or AR and write per-block translation overrides.</p></article>
+        <article class="cell feature"><span class="num">B-07</span><h3>Device preview</h3><p>Desktop, tablet and mobile widths in the centre pane, rendered by the same server renderer as the live site.</p></article>
+        <article class="cell feature"><span class="num">B-08</span><h3>Saved sections</h3><p>Store any configured block as a reusable preset and drop it into another page.</p></article>
       </div>
     </section>
 
-    <section class="section shell">
+    <section class="section shell" id="email">
       <div class="section-head">
-        <div><p class="eyebrow">SPACE <b>//</b> THE DASHBOARD</p><h2>Everything a studio runs on.</h2></div>
-        <p>Built on the shared dashboard framework: Bootstrap 5, Bootstrap Icons, ApexCharts and Flatpickr, re-skinned in MUUSE colours.</p>
+        <div><p class="eyebrow">EMAIL STUDIO <b>//</b> TRANSACTIONAL + CAMPAIGNS</p><h2>Every email, editable.</h2></div>
+        <p>The same three-pane craft as the Content Studio: blocks on the left, live rendered preview in the centre, block settings on the right.</p>
       </div>
       <div class="gallery">
-        <button class="shot reveal" type="button" data-label="SPACE // OVERVIEW"><img src="assets/img/space.jpeg" alt="Space overview" loading="lazy"><figcaption><span><b>SPACE</b> // OVERVIEW</span><span>05</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="MEDIA LIBRARY"><img src="assets/img/media.jpeg" alt="Media library grid with folders and uploads" loading="lazy"><figcaption><span><b>MEDIA</b> // LIBRARY</span><span>06</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="REFUNDS // LIST"><img src="assets/img/refunds.jpeg" alt="Refunds list with amounts, status badges and sort options" loading="lazy"><figcaption><span><b>REFUNDS</b> // LIST</span><span>06B</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="REFUNDS // TRIAGE"><img src="assets/img/refund-requests.jpeg" alt="Refund requests page with pending asks and approve or decline forms" loading="lazy"><figcaption><span><b>REFUNDS</b> // TRIAGE</span><span>06C</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="SETTINGS // TABBED CONFIG"><img src="assets/img/settings.jpeg" alt="Settings page with tabbed configuration" loading="lazy"><figcaption><span><b>SETTINGS</b> // CONFIG</span><span>07</span></figcaption></button>
-        <button class="shot reveal" type="button" data-label="ANALYTICS // SIGNAL"><img src="assets/img/analytics.jpeg" alt="Analytics report with traffic chart and breakdowns" loading="lazy"><figcaption><span><b>ANALYTICS</b> // SIGNAL</span><span>08</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="EMAIL STUDIO // TEMPLATE GALLERY"><img src="assets/img/email-gallery.jpeg" alt="Email Studio gallery with 14 stacked template cards and live rendered previews that fit each box" loading="lazy" width="1600" height="1000"><figcaption><span><b>EMAIL STUDIO</b> // TEMPLATE GALLERY</span><span>07</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="EMAIL STUDIO // BLOCK EDITOR"><img src="assets/img/email-editor.jpeg" alt="Email Studio block editor with structure list, live preview and block inspector" loading="lazy" width="1600" height="1000"><figcaption><span><b>EMAIL STUDIO</b> // BLOCK EDITOR</span><span>08</span></figcaption></button>
+      </div>
+      <div class="grid grid-3" style="margin-top:22px">
+        <article class="cell feature"><span class="num">E-01</span><h3>Block-based WYSIWYG</h3><p>Twelve schema-driven blocks: heading, eyebrow, paragraph, image, button, quote, callout, signature, divider, spacer, columns and footer. Undo/redo, reorder, duplicate and delete.</p><span class="tags"><span class="tag">Richtext</span><span class="tag">Live preview</span></span></article>
+        <article class="cell feature"><span class="num">E-02</span><h3>Media library images</h3><p><em>Choose from library</em> opens the shared media picker with search, filters and upload; selected images render in preview and sent mail with alt text.</p><span class="tags"><span class="tag">Picker</span><span class="tag">Alt text</span></span></article>
+        <article class="cell feature"><span class="num">E-03</span><h3>All transactional mail</h3><p>Fourteen designs seed on migrate: 11 transactional templates keyed to built-in mail (receipt, order, contact, ticket, proposal, survey, invite, digest and more) plus 3 campaign starters.</p><span class="tags"><span class="tag">Keyed overrides</span><span class="tag">Fallback</span></span></article>
+        <article class="cell feature"><span class="num">E-04</span><h3>Live previews that fit</h3><p>The gallery renders every template through the real email renderer into sandboxed previews scaled to the card width - no raw template tags in titles or clipped layouts.</p><span class="tags"><span class="tag">Sandboxed</span><span class="tag">Responsive</span></span></article>
+        <article class="cell feature"><span class="num">E-05</span><h3>Publish &amp; test</h3><p>Save drafts, publish, duplicate and send a test to any address. Published keyed templates replace built-in mail; drafts or errors fall back safely.</p><span class="tags"><span class="tag">Draft / publish</span><span class="tag">Test send</span></span></article>
+        <article class="cell feature"><span class="num">E-06</span><h3>Six provider kinds</h3><p>SMTP, SendGrid, Mailgun, Postmark, Resend and Amazon SES. Secrets are encrypted at rest and preserved when editing a provider.</p><span class="tags"><span class="tag">Resend</span><span class="tag">Webhooks</span></span></article>
+      </div>
+    </section>
+
+    <section class="section shell" id="banners">
+      <div class="section-head">
+        <div><p class="eyebrow">BANNER STUDIO <b>//</b> POPUPS, BARS &amp; STRIPS</p><h2>Interruptions, on brand.</h2></div>
+        <p>Announcement bars, inline strips and popups built from editable presets with image/video support, targeting and telemetry.</p>
+      </div>
+      <div class="gallery">
+        <button class="shot reveal " type="button" data-label="BANNER STUDIO // GALLERY"><img src="assets/img/banners-gallery.jpeg" alt="Banner Studio gallery with live responsive banner previews, statuses and performance numbers" loading="lazy" width="1600" height="1000"><figcaption><span><b>BANNER STUDIO</b> // GALLERY</span><span>09</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="BANNER STUDIO // EDITOR"><img src="assets/img/banner-editor.jpeg" alt="Banner Studio editor with layers rail, live preview canvas and content inspector including WYSIWYG body" loading="lazy" width="1600" height="1000"><figcaption><span><b>BANNER STUDIO</b> // EDITOR</span><span>10</span></figcaption></button>
+      </div>
+      <div class="grid grid-3" style="margin-top:22px">
+        <article class="cell feature"><span class="num">N-01</span><h3>Ten presets</h3><p>Announcement bar, urgent alert, footer strip, inline promo, home hero strip, media-left strip, popup card, popup with image, popup with video and popup notice.</p><span class="tags"><span class="tag">Popups</span><span class="tag">Inline</span></span></article>
+        <article class="cell feature"><span class="num">N-02</span><h3>Images, video &amp; rich body</h3><p>Pick a library image or video (or paste a video URL), set autoplay, alt text and image position, and write sanitised rich body copy with the WYSIWYG toolbar.</p><span class="tags"><span class="tag">Media picker</span><span class="tag">Video</span></span></article>
+        <article class="cell feature"><span class="num">N-03</span><h3>Popup behaviour</h3><p>Popup delay, frequency cap, dismissible state, Escape to close, and remember-dismissed. Public markup ships with its own CSS and JS - no external dependency.</p><span class="tags"><span class="tag">Delay</span><span class="tag">Frequency</span></span></article>
+        <article class="cell feature"><span class="num">N-04</span><h3>Targeting preview</h3><p>Restrict by path prefix, language and device; a preview screen enters a path, language and device and shows exactly which active banners a visitor would see.</p><span class="tags"><span class="tag">Paths</span><span class="tag">Locale</span></span></article>
+        <article class="cell feature"><span class="num">N-05</span><h3>A/B variants</h3><p>Add weighted variants per banner with their own headline, copy, CTA and image. Rotation is sticky per visitor and each variant tracks impressions, clicks and dismissals.</p><span class="tags"><span class="tag">Weighted</span><span class="tag">Report</span></span></article>
+        <article class="cell feature"><span class="num">N-06</span><h3>Live editing</h3><p>Layers rail for Content, Media, Actions, Design, Placement and Schedule; the preview updates as you type and saves through the JSON API with publish and archive actions.</p><span class="tags"><span class="tag">Preview</span><span class="tag">Undo / redo</span></span></article>
+      </div>
+    </section>
+
+    <section class="section shell" id="space">
+      <div class="section-head">
+        <div><p class="eyebrow">SPACE <b>//</b> THE DASHBOARD</p><h2>Everything a studio runs on.</h2></div>
+        <p>A shared dashboard framework: Bootstrap 5, Bootstrap Icons, ApexCharts and Flatpickr, re-skinned in MUUSE theme colours and tokens - light and dark.</p>
+      </div>
+      <div class="gallery gallery-3">
+        <button class="shot reveal " type="button" data-label="SPACE // OVERVIEW"><img src="assets/img/space.jpeg" alt="Space overview with themed sidebar, stats and traffic chart" loading="lazy" width="1600" height="1000"><figcaption><span><b>SPACE</b> // OVERVIEW</span><span>11</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="MEDIA // LIBRARY"><img src="assets/img/media.jpeg" alt="Media library grid with filters, saved filters and bulk actions" loading="lazy" width="1600" height="1000"><figcaption><span><b>MEDIA</b> // LIBRARY</span><span>12</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="MEDIA // DRAWER"><img src="assets/img/media-drawer.jpeg" alt="Media right-side telemetry drawer with actions, facts and details form" loading="lazy" width="1600" height="1000"><figcaption><span><b>MEDIA</b> // DRAWER</span><span>13</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="SETTINGS // CONFIG"><img src="assets/img/settings.jpeg" alt="Settings page with tabbed configuration" loading="lazy" width="1600" height="1000"><figcaption><span><b>SETTINGS</b> // CONFIG</span><span>14</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="SETTINGS // STORAGE &amp; CDN"><img src="assets/img/settings-storage.jpeg" alt="Settings Storage &amp; CDN tab with driver, bucket, CloudFront and cache controls" loading="lazy" width="1600" height="1000"><figcaption><span><b>SETTINGS</b> // STORAGE &amp; CDN</span><span>15</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="SPACE // NOTIFICATIONS"><img src="assets/img/notifications.jpeg" alt="Notifications inbox with filters, saved filters and read state" loading="lazy" width="1600" height="1000"><figcaption><span><b>SPACE</b> // NOTIFICATIONS</span><span>16</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="ANALYTICS // SIGNAL"><img src="assets/img/analytics.jpeg" alt="Analytics report with traffic chart, funnel and period controls" loading="lazy" width="1600" height="1000"><figcaption><span><b>ANALYTICS</b> // SIGNAL</span><span>17</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="SEARCH // INSIGHTS"><img src="assets/img/search-insights.jpeg" alt="Search insights with top queries, zero-result gaps, coverage and click-through" loading="lazy" width="1600" height="1000"><figcaption><span><b>SEARCH</b> // INSIGHTS</span><span>18</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="REFUNDS // LIST"><img src="assets/img/refunds.jpeg" alt="Refunds list with amounts, status badges and sort options" loading="lazy" width="1600" height="1000"><figcaption><span><b>REFUNDS</b> // LIST</span><span>19</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="REFUNDS // TRIAGE"><img src="assets/img/refund-requests.jpeg" alt="Refund requests page with pending asks and approve or decline forms" loading="lazy" width="1600" height="1000"><figcaption><span><b>REFUNDS</b> // TRIAGE</span><span>20</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="LICENSE // HUB STATE"><img src="assets/img/license.jpeg" alt="License page with certificate facts, activation form and Hub check history" loading="lazy" width="1600" height="1000"><figcaption><span><b>LICENSE</b> // HUB STATE</span><span>21</span></figcaption></button>
       </div>
       <div class="grid grid-4" style="margin-top:22px">
-        <article class="cell feature"><span class="num">C-01</span><h3>30+ resources</h3><p>Every list paginates and shows an image thumbnail or an icon. Filters, search and sorting are server-side.</p></article>
-        <article class="cell feature"><span class="num">C-02</span><h3>Media library</h3><p>Folders, WebP variants, duplicate detection, alt text, credits, usage tracking and S3 + CloudFront storage.</p></article>
-        <article class="cell feature"><span class="num">C-03</span><h3>Tabbed settings</h3><p>General, branding, theme, contact, availability, commerce, email, payments, sign-in, security, distribution and maintenance.</p></article>
-        <article class="cell feature"><span class="num">C-04</span><h3>Telemetry</h3><p>Real counters from real rows: orders, revenue, subscribers, open rates, pipeline value, hours logged, page views and audit events.</p></article>
+        <article class="cell feature"><span class="num">C-01</span><h3>30+ resources</h3><p>Every list paginates and shows an image thumbnail or icon. Filters, search, sorting and saved filters are server-side and shareable.</p></article>
+        <article class="cell feature"><span class="num">C-02</span><h3>Media &amp; CDN</h3><p>Folders, WebP variants, duplicate detection, alt text, credits, usage tracking, a right-side telemetry drawer and runtime S3 + CloudFront storage.</p></article>
+        <article class="cell feature"><span class="num">C-03</span><h3>Theme-aware shell</h3><p>The sidebar reads ThemeSettings tokens, uses the site logo (dark/light/mark fallback) and opens to exact active sections. Light and dark modes both ship styled.</p></article>
+        <article class="cell feature"><span class="num">C-04</span><h3>Telemetry</h3><p>Real counters from real rows: orders, revenue, subscribers, open rates, pipeline value, hours logged, page views, search insights and audit events.</p></article>
+      </div>
+    </section>
+
+    <section class="section shell" id="account">
+      <div class="section-head">
+        <div><p class="eyebrow">ACCOUNT CENTRE <b>//</b> CUSTOMERS</p><h2>A storefront for what they own.</h2></div>
+        <p>The redesigned <code>/account/</code> gives customers one shell with a profile card, left navigation and live counts across orders, files and asks.</p>
+      </div>
+      <div class="gallery">
+        <button class="shot reveal span-2" type="button" data-label="ACCOUNT // OVERVIEW"><img src="assets/img/account.jpeg" alt="Customer account centre with profile photo, left navigation, count cards and recent orders" loading="lazy" width="1600" height="1000"><figcaption><span><b>ACCOUNT</b> // OVERVIEW</span><span>22</span></figcaption></button>
+      </div>
+      <div class="grid grid-3" style="margin-top:22px">
+        <article class="cell feature"><span class="num">F-01</span><h3>Profile photo &amp; shell</h3><p>Upload or remove a profile photo through media validation; initials fallback when empty. Shared left-nav panel links every account surface and highlights the current section.</p></article>
+        <article class="cell feature"><span class="num">F-02</span><h3>Orders, licenses &amp; downloads</h3><p>Order history with search and status filter, order detail, receipts and invoices, downloadable grants, license activation, deliverables, refund requests and addresses.</p></article>
+        <article class="cell feature"><span class="num">F-03</span><h3>Security &amp; privacy</h3><p>Security panel links two-factor, passkeys, active sessions and sign-in history. Download-my-data exports the customer - never passwords, session keys or tokens.</p></article>
       </div>
     </section>
 
     <section class="section shell">
       <div class="section-head">
         <div><p class="eyebrow">OPERATIONS <b>//</b> THE ENGINES</p><h2>The unglamorous, important parts.</h2></div>
-        <p>Payments, email, hiring, support, analytics and accounts - each one a first-class app.</p>
+        <p>Payments, email, hiring, support, analytics, search, banners and accounts - each one a first-class app.</p>
       </div>
       <div class="grid grid-3">
-        <article class="cell feature"><span class="num">D-01</span><h3>Commerce</h3><p>Session cart, coupons, orders, secure download grants, receipts and signed webhooks for Stripe, PayPal, Flutterwave v4 and Paystack.</p></article>
-        <article class="cell feature"><span class="num">D-02</span><h3>Email Studio</h3><p>Double opt-in subscribers, segments, templates, campaigns, per-recipient delivery rows, open/click tracking and SMTP/SendGrid/Mailgun/Postmark/SES providers.</p></article>
-        <article class="cell feature"><span class="num">D-03</span><h3>Service workspace</h3><p>Public intake, proposals with a client acceptance page, engagements, milestones, time entries, availability slots and discovery calls.</p></article>
-        <article class="cell feature"><span class="num">D-04</span><h3>Support desk</h3><p>Contact messages from the site, conversion to numbered tickets, threaded replies, internal notes, canned responses, SLA due dates and a customer portal.</p></article>
-        <article class="cell feature"><span class="num">D-05</span><h3>Analytics</h3><p>First-party page views with hashed IPs, device/browser/country breakdowns, product events, daily snapshots and retention pruning.</p></article>
-        <article class="cell feature"><span class="num">D-06</span><h3>Accounts</h3><p>UUID user model, roles, staff gating, Google/GitHub/LinkedIn/Apple sign-in, MFA with TOTP, recovery codes and passkeys, plus sign-in telemetry.</p></article>
-        <article class="cell feature"><span class="num">D-07</span><h3>Banners &amp; notifications</h3><p>Scheduled site banners with impression/click/dismiss counters and an in-app notification inbox.</p></article>
-        <article class="cell feature"><span class="num">D-08</span><h3>Audit log</h3><p>Every staff mutation, sign-in and payment event is recorded with actor, target, IP and a change summary.</p></article>
-        <article class="cell feature"><span class="num">D-09</span><h3>Licensing</h3><p>Ed25519-signed certificates from the Dakidarts LicenseHub, domain binding and a fail-closed write lock. Codester and demo builds opt out.</p></article>
+        <article class="cell feature"><span class="num">D-01</span><h3>Commerce</h3><p>Session cart, coupons with minimums, orders, secure download grants, receipts and signed webhooks for Stripe, PayPal, Flutterwave and Paystack - with real provider refund APIs and idempotent refund webhooks.</p></article>
+        <article class="cell feature"><span class="num">D-02</span><h3>Email Studio</h3><p>Double opt-in subscribers, segments, templates, campaigns, per-recipient delivery rows, open/click tracking, suppressions and editable transactional designs.</p></article>
+        <article class="cell feature"><span class="num">D-03</span><h3>Service workspace</h3><p>Public intake, proposals with a client acceptance page, engagements, milestones, time entries, versioned deliverables with client approval and a shared account deliverables view.</p></article>
+        <article class="cell feature"><span class="num">D-04</span><h3>Support desk</h3><p>Contact messages, conversion to numbered tickets, threaded replies, internal notes, canned responses, SLA due dates, CSAT surveys and a customer portal.</p></article>
+        <article class="cell feature"><span class="num">D-05</span><h3>Analytics</h3><p>First-party page views with hashed IPs, device/browser/country breakdowns, product events, funnels, broken links, daily snapshots, revenue net of refunds and retention pruning.</p></article>
+        <article class="cell feature"><span class="num">D-06</span><h3>Accounts</h3><p>UUID user models, roles, staff gating, social sign-in, MFA with TOTP, recovery codes and passkeys, personal account centre and sign-in telemetry.</p></article>
+        <article class="cell feature"><span class="num">D-07</span><h3>Banners &amp; notifications</h3><p>A/B banner presets with impression/click/dismiss telemetry and a grouped in-app notification inbox with categories, minimum levels, digests and archive controls.</p></article>
+        <article class="cell feature"><span class="num">D-08</span><h3>Audit log</h3><p>Every staff mutation, sign-in and payment event is recorded with actor, target, IP and a change summary - searchable and exportable.</p></article>
+        <article class="cell feature"><span class="num">D-09</span><h3>Licensing</h3><p>Ed25519-signed dklh1 certificates from LicenseHub, encrypted key storage, heartbeat, update checks, offline grace, domain binding and a fail-closed write lock. Codester and demo builds opt out.</p></article>
       </div>
     </section>
 
@@ -114,13 +188,16 @@
         <table>
           <thead><tr><th>System</th><th>Public</th><th>Space</th><th>API / Webhook</th><th>Telemetry</th></tr></thead>
           <tbody>
-            <tr><td>CMS pages</td><td>Rendered pages</td><td>Pages + Studio</td><td>Studio JSON API</td><td>Views, revisions, locks</td></tr>
-            <tr><td>Collections</td><td>Archives, detail, taxonomy</td><td>CRUD for four types</td><td>-</td><td>View, share, download counts</td></tr>
-            <tr><td>Commerce</td><td>Cart, checkout, order, download</td><td>Orders, payments, coupons</td><td>Provider webhooks</td><td>Revenue, webhook events</td></tr>
-            <tr><td>Newsletter</td><td>Subscribe, confirm, unsubscribe</td><td>Subscribers, templates, campaigns</td><td>Open/click tracking</td><td>Deliveries, events, rates</td></tr>
-            <tr><td>Services</td><td>Request, proposal, booking</td><td>Pipeline workspace</td><td>-</td><td>Weighted value, hours</td></tr>
-            <tr><td>Support</td><td>Contact form, ticket portal</td><td>Inbox, tickets</td><td>Contact API</td><td>SLA, satisfaction</td></tr>
-            <tr><td>Analytics</td><td>Automatic capture</td><td>Reports</td><td>Event endpoint</td><td>Views, events, snapshots</td></tr>
+            <tr><td>CMS pages</td><td>Rendered pages + SEO/custom CSS</td><td>Pages + Studio panels</td><td>Studio JSON API</td><td>Views, revisions, locks</td></tr>
+            <tr><td>Collections</td><td>Archives, detail, taxonomy</td><td>CRUD for four types</td><td>-</td><td>Views, share, download counts</td></tr>
+            <tr><td>Media &amp; CDN</td><td>Public URLs / CDN</td><td>Library + drawer + Storage tab</td><td>Picker API + sync command</td><td>Usage, downloads, variants</td></tr>
+            <tr><td>Commerce</td><td>Cart, checkout, order, download</td><td>Orders, refunds, providers, webhooks</td><td>Provider + refund webhooks</td><td>Revenue, refunds, webhook events</td></tr>
+            <tr><td>Email Studio</td><td>Subscribe, confirm, unsubscribe</td><td>Block editor, templates, campaigns</td><td>Provider webhooks</td><td>Deliveries, events, rates</td></tr>
+            <tr><td>Banner Studio</td><td>Bars, strips, popups</td><td>Editor, targeting, report</td><td>Telemetry endpoints</td><td>Impressions, clicks, A/B variants</td></tr>
+            <tr><td>Services</td><td>Request, proposal, booking</td><td>Pipeline + deliverables</td><td>-</td><td>Weighted value, hours, CSAT</td></tr>
+            <tr><td>Support</td><td>Contact form, ticket portal</td><td>Inbox, tickets, SLA</td><td>Contact API</td><td>SLA, satisfaction</td></tr>
+            <tr><td>Search &amp; analytics</td><td>Automatic + ranked search</td><td>Insights, funnels, snapshots</td><td>Event endpoint</td><td>Queries, clicks, views, revenue</td></tr>
+            <tr><td>Licensing</td><td>-</td><td>License + checks history</td><td>LicenseHub v1 client</td><td>Hub call audit trail</td></tr>
           </tbody>
         </table>
       </div>
@@ -129,24 +206,48 @@
     <section class="section shell">
       <div class="cta-band reveal">
         <div><p class="eyebrow">NEXT <b>//</b></p><h2>Install it in ten minutes.</h2><p>Requirements, setup, seeding and the first-run checklist are in the manual.</p></div>
-        <a class="btn btn-primary" href="docs.html">READ THE MANUAL <span class="btn-arrow" aria-hidden="true"></span></a>
+        <a class="btn btn-primary" href="docs.html">Read the manual <span class="btn-arrow" aria-hidden="true"></span></a>
       </div>
     </section>
+
   </main>
 
   <footer class="docs-footer shell">
     <div class="footer-grid">
-      <div class="footer-col"><p>Documentation</p><a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a></div>
-      <div class="footer-col"><p>Product</p><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo</a><a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a><a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a></div>
-      <div class="footer-col"><p>Dakidarts®</p><a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a><a href="mailto:support@muuse.dev">support@muuse.dev</a></div>
+      <div class="footer-col">
+        <p>Documentation</p>
+        <a href="index.html">Overview</a>
+        <a href="features.html">Features</a>
+        <a href="docs.html">Manual</a>
+        <a href="changelog.html">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <p>Product</p>
+        <a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+        <a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a>
+        <a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a>
+      </div>
+      <div class="footer-col">
+        <p>Dakidarts®</p>
+        <a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a>
+        <a href="mailto:support@muuse.dev">support@muuse.dev</a>
+      </div>
     </div>
     <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
-    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.1.0</span><a href="#top">BACK TO TOP</a></div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Dakidarts®</span>
+      <span>MUUSE v1.2.0 · Buyer documentation</span>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
 
-  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Screenshot preview">
-    <div class="lightbox-inner"><img data-lightbox-img src="" alt=""><div class="lightbox-bar"><span data-lightbox-label></span><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">×</button></div></div>
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
+    <div class="lightbox-inner">
+      <img data-lightbox-img src="assets/img/space.jpeg" alt="">
+      <div class="lightbox-bar"><span data-lightbox-label></span><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">×</button></div>
+    </div>
   </div>
+
   <script src="assets/js/docs.js"></script>
 </body>
 </html>

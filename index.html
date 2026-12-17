@@ -4,52 +4,96 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MUUSE // Documentation &amp; Buyer Guide</title>
-  <meta name="description" content="Official documentation for MUUSE: the portfolio and studio platform built with Django, a block-based Content Studio and a full Space dashboard.">
+  <meta name="description" content="Official documentation for MUUSE: the portfolio and studio platform built with Django, a block-based Content Studio, Email Studio, Banner Studio and a full Space dashboard.">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#030508">
+  <link rel="canonical" href="https://muuse.dakidarts.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MUUSE Documentation">
+  <meta property="og:title" content="MUUSE // Documentation &amp; Buyer Guide">
+  <meta property="og:description" content="Official documentation for MUUSE: the portfolio and studio platform built with Django, a block-based Content Studio, Email Studio, Banner Studio and a full Space dashboard.">
+  <meta property="og:url" content="https://muuse.dakidarts.com/">
+  <meta property="og:image" content="https://muuse.dakidarts.com/assets/img/home.jpeg">
+  <meta property="og:image:alt" content="MUUSE overview screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MUUSE // Documentation &amp; Buyer Guide">
+  <meta name="twitter:description" content="Official documentation for MUUSE: the portfolio and studio platform built with Django, a block-based Content Studio, Email Studio, Banner Studio and a full Space dashboard.">
+  <meta name="twitter:image" content="https://muuse.dakidarts.com/assets/img/home.jpeg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/docs.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://muuse.dakidarts.com/#organization", "name": "Dakidarts", "url": "https://dakidarts.com", "logo": "https://muuse.dakidarts.com/assets/img/logo.svg"}, {"@type": "WebSite", "@id": "https://muuse.dakidarts.com/#website", "name": "MUUSE Documentation", "url": "https://muuse.dakidarts.com/", "publisher": {"@id": "https://muuse.dakidarts.com/#organization"}, "inLanguage": "en"}, {"@type": "WebPage", "name": "MUUSE // Documentation & Buyer Guide", "description": "Official documentation for MUUSE: the portfolio and studio platform built with Django, a block-based Content Studio, Email Studio, Banner Studio and a full Space dashboard.", "url": "https://muuse.dakidarts.com/", "isPartOf": {"@id": "https://muuse.dakidarts.com/#website"}, "about": {"@type": "SoftwareApplication", "name": "MUUSE", "softwareVersion": "1.2.0", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}, "inLanguage": "en"}]}</script>
 </head>
 <body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="docs-hud">
-    <a class="hud-brand" href="index.html">MUUSE<span>//</span>DOCS</a>
-    <nav class="hud-nav" data-hud-nav aria-label="Documentation">
-      <a href="index.html" class="is-active">Overview</a>
-      <a href="features.html">Features</a>
-      <a href="docs.html">Manual</a>
-      <a href="changelog.html">Changelog</a>
-      <a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
-    </nav>
-    <div class="hud-meta">
-      <span class="chip chip-accent">V 1.1.0</span>
-      <span class="chip">DAKIDARTS®</span>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button>
-    </div>
+    <a class="hud-brand" href="index.html" aria-label="MUUSE documentation home"><span class="hud-mark" aria-hidden="true">M<span>//</span></span><span class="hud-label">MUUSE<span>//</span>DOCS</span></a>
+    <nav class="hud-nav" data-hud-nav aria-label="Documentation"><a href="index.html" class="is-active" aria-current="page">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a></nav>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.2.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
+
     <section class="hero shell">
       <div class="hero-inner">
         <div class="reveal">
-          <p class="eyebrow">DOCUMENTATION <b>//</b> PORTFOLIO PLATFORM <b>//</b> BUYER GUIDE</p>
-          <h1 class="hero-title">A portfolio platform built like an <em>instrument.</em></h1>
-          <p class="lede">MUUSE is a complete Django backend for the MUUSE portfolio template: a block-based Content Studio, a staff dashboard, commerce, newsletter, support, a service workspace, analytics and licensing. This manual gets you installed, configured and shipping.</p>
+          <p class="eyebrow">DOCUMENTATION <b>//</b> PORTFOLIO PLATFORM <b>//</b> RELEASE 1.2</p>
+          <h1 class="hero-title">A studio platform built like an <em>instrument.</em></h1>
+          <p class="lede">MUUSE is a complete Django backend for the MUUSE portfolio template: a block-based Content Studio with SEO controls, Space dashboard, Media library with S3 + CloudFront, Email Studio, Banner Studio, commerce, services, support, search, analytics, customer accounts and LicenseHub licensing. This manual gets you installed, configured and shipping.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="docs.html">READ THE MANUAL <span class="btn-arrow" aria-hidden="true"></span></a>
-            <a class="btn" href="features.html">BROWSE FEATURES <span class="btn-arrow" aria-hidden="true"></span></a>
+            <a class="btn btn-primary" href="docs.html">Read the manual <span class="btn-arrow" aria-hidden="true"></span></a>
+            <a class="btn" href="features.html">Browse features <span class="btn-arrow" aria-hidden="true"></span></a>
           </div>
           <div class="telemetry" aria-label="Platform telemetry">
             <div><b>36</b><span>CMS blocks</span></div>
             <div><b>30+</b><span>Space resources</span></div>
-            <div><b>6</b><span>Languages</span></div>
-            <div><b>3</b><span>Editions</span></div>
+            <div><b>14</b><span>Email templates</span></div>
+            <div><b>10</b><span>Banner presets</span></div>
           </div>
         </div>
         <figure class="frame reveal" style="margin:0">
-          <img src="assets/img/home.jpeg" alt="The MUUSE home page: dark instrument-panel layout with the HUD frame, large title and portrait">
+          <img src="assets/img/home.jpeg" alt="The MUUSE public home page: dark instrument-panel layout with HUD frame, large typographic hero and portrait" width="1600" height="1000">
           <figcaption class="frame-caption"><span><b>FIG. 01</b> // PUBLIC SITE</span><span class="live">LIVE CAPTURE</span></figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="release">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">RELEASE 1.2 <b>//</b> HIGHLIGHTS</p>
+          <h2>New in this cut.</h2>
+        </div>
+        <p>Built, wired and tested end to end - no mock screens and no placeholder actions.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="cell feature reveal">
+          <span class="num">01 // EMAIL STUDIO</span>
+          <h3>Block-based email editor</h3>
+          <p>Three-pane block editor with live preview, media-library images, test sends, 11 transactional overrides and 3 campaign designs seeded out of the box.</p>
+          <div class="tags"><span class="tag">12 blocks</span><span class="tag">14 templates</span><span class="tag">Resend</span></div>
+        </article>
+        <article class="cell feature reveal">
+          <span class="num">02 // BANNER STUDIO</span>
+          <h3>Popups, media &amp; A/B</h3>
+          <p>Ten presets from announcement bars to video popups, rich body copy, library media, targeting preview, weighted A/B variants and live preview cards.</p>
+          <div class="tags"><span class="tag">10 presets</span><span class="tag">Popup JS</span><span class="tag">Telemetry</span></div>
+        </article>
+        <article class="cell feature reveal">
+          <span class="num">03 // MEDIA &amp; CDN</span>
+          <h3>Runtime S3 + CloudFront</h3>
+          <p>Configure S3 and CloudFront in Space, sync local media to the CDN, invalidate paths, and serve CDN-only URLs when configured. The library gains a right-side telemetry drawer.</p>
+          <div class="tags"><span class="tag">Sync command</span><span class="tag">Drawer</span><span class="tag">Private root</span></div>
+        </article>
+        <article class="cell feature reveal">
+          <span class="num">04 // STUDIO SEO + ACCOUNT</span>
+          <h3>Left-rail panels &amp; account centre</h3>
+          <p>Studio rail tabs for Sections, SEO, History and Settings; canonical, OG image, custom CSS, login-only pages and sitemap controls. Customers get a rich <code>/account/</code> centre with profile photo.</p>
+          <div class="tags"><span class="tag">Canonical</span><span class="tag">Schema</span><span class="tag">Nav shell</span></div>
+        </article>
       </div>
     </section>
 
@@ -65,22 +109,22 @@
         <article class="cell feature reveal">
           <span class="num">01 // PUBLIC</span>
           <h3>The site</h3>
-          <p>CMS pages, four collections, archives, taxonomy, search, RSS and sitemap. Rendering is driven by your SiteSettings and ThemeSettings, never hardcoded.</p>
+          <p>CMS pages, four collections, archives, taxonomy, search with suggestions, RSS and sitemap. Rendering is driven by SiteSettings and ThemeSettings, never hardcoded.</p>
         </article>
         <article class="cell feature reveal">
           <span class="num">02 // STUDIO</span>
           <h3>Content Studio</h3>
-          <p>A three-pane, Shopify-style editor: layers and a section library on the left, a device preview in the centre, schema-driven settings on the right.</p>
+          <p>A three-pane editor: layers and a live section library, device preview in the centre, schema-driven settings on the right, plus SEO, History and Settings panels on the left rail.</p>
         </article>
         <article class="cell feature reveal">
           <span class="num">03 // SPACE</span>
           <h3>Dashboard</h3>
-          <p>Pages, projects, posts, products, services, media, orders, subscribers, campaigns, tickets, users, settings, analytics and the audit log.</p>
+          <p>Pages, projects, posts, products, services, media, Email Studio, Banner Studio, orders, subscribers, campaigns, tickets, users, settings, search insights, analytics and audit log.</p>
         </article>
         <article class="cell feature reveal">
           <span class="num">04 // SYSTEM</span>
           <h3>The backend</h3>
-          <p>Commerce with Stripe, PayPal, Flutterwave and Paystack, a Service workspace, Email Studio, banners, notifications and LicenseHub enforcement.</p>
+          <p>Commerce with Stripe, PayPal, Flutterwave and Paystack plus provider refunds, a Service workspace with client deliverables, support desk, notifications and LicenseHub licensing.</p>
         </article>
       </div>
     </section>
@@ -94,17 +138,17 @@
         <p>Every list below is a real Django app with models, views, dashboard surfaces, telemetry and tests.</p>
       </div>
       <ul class="sys-list reveal">
-        <li><span class="idx">S-01</span><span class="name">Content Studio</span><span class="note">Pages · blocks · revisions · locks · presets</span></li>
+        <li><span class="idx">S-01</span><span class="name">Content Studio</span><span class="note">Pages · blocks · SEO rail · revisions · locks · presets</span></li>
         <li><span class="idx">S-02</span><span class="name">Collections</span><span class="note">Projects · Journal · Services · Products</span></li>
-        <li><span class="idx">S-03</span><span class="name">Media library</span><span class="note">Folders · variants · S3 + CloudFront</span></li>
-        <li><span class="idx">S-04</span><span class="name">Commerce</span><span class="note">Orders · payments · webhooks · downloads</span></li>
-        <li><span class="idx">S-05</span><span class="name">Service workspace</span><span class="note">Requests · proposals · engagements · time</span></li>
-        <li><span class="idx">S-06</span><span class="name">Email Studio</span><span class="note">Subscribers · segments · campaigns · providers</span></li>
-        <li><span class="idx">S-07</span><span class="name">Support desk</span><span class="note">Contact messages · tickets · SLA · portal</span></li>
-        <li><span class="idx">S-08</span><span class="name">Analytics &amp; telemetry</span><span class="note">Page views · events · snapshots · audit log</span></li>
-        <li><span class="idx">S-09</span><span class="name">Banners &amp; notifications</span><span class="note">Scheduling · impressions · clicks · dismissals</span></li>
-        <li><span class="idx">S-10</span><span class="name">Accounts &amp; access</span><span class="note">UUID users · roles · Google/GitHub/LinkedIn/Apple · MFA</span></li>
-        <li><span class="idx">S-11</span><span class="name">Licensing &amp; editions</span><span class="note">Dakidarts · Codester · Demo</span></li>
+        <li><span class="idx">S-03</span><span class="name">Media library</span><span class="note">Folders · variants · telemetry drawer · S3 + CloudFront sync</span></li>
+        <li><span class="idx">S-04</span><span class="name">Commerce</span><span class="note">Orders · provider refunds · webhooks · downloads · invoices</span></li>
+        <li><span class="idx">S-05</span><span class="name">Service workspace</span><span class="note">Requests · proposals · engagements · deliverables · time</span></li>
+        <li><span class="idx">S-06</span><span class="name">Email Studio</span><span class="note">Block editor · 14 designs · campaigns · media picker · Resend</span></li>
+        <li><span class="idx">S-07</span><span class="name">Banner Studio</span><span class="note">10 presets · popups · video · targeting · A/B · telemetry</span></li>
+        <li><span class="idx">S-08</span><span class="name">Support desk</span><span class="note">Contact messages · tickets · SLA · survey · portal</span></li>
+        <li><span class="idx">S-09</span><span class="name">Search &amp; analytics</span><span class="note">Ranked search · suggestions · insights · funnels · snapshots</span></li>
+        <li><span class="idx">S-10</span><span class="name">Accounts &amp; access</span><span class="note">Account centre · profile photo · roles · social sign-in · MFA</span></li>
+        <li><span class="idx">S-11</span><span class="name">Licensing &amp; editions</span><span class="note">Dakidarts · Codester · demo · LicenseHub v1</span></li>
         <li><span class="idx">S-12</span><span class="name">Localisation</span><span class="note">EN · FR · ES · DE · PT · AR (RTL)</span></li>
       </ul>
     </section>
@@ -118,17 +162,15 @@
         <p>Captured from the running application - not mockups. Select any frame to enlarge it.</p>
       </div>
       <div class="gallery">
-        <button class="shot reveal" type="button" data-label="SPACE // OVERVIEW">
-          <img src="assets/img/space.jpeg" alt="MUUSE Space dashboard overview with statistics cards, traffic chart and recent activity" loading="lazy">
-          <figcaption><span><b>SPACE</b> // OVERVIEW</span><span>01</span></figcaption>
-        </button>
-        <button class="shot reveal" type="button" data-label="CONTENT STUDIO // THREE-PANE EDITOR">
-          <img src="assets/img/studio.jpeg" alt="MUUSE Content Studio with the layer rail, live device preview and block settings inspector" loading="lazy">
-          <figcaption><span><b>STUDIO</b> // EDITOR</span><span>02</span></figcaption>
-        </button>
+        <button class="shot reveal " type="button" data-label="SPACE // OVERVIEW"><img src="assets/img/space.jpeg" alt="MUUSE Space dashboard overview with themed sidebar, statistics cards, traffic chart and pipeline panel" loading="lazy" width="1600" height="1000"><figcaption><span><b>SPACE</b> // OVERVIEW</span><span>01</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="STUDIO // SEO PANEL"><img src="assets/img/studio-seo.jpeg" alt="Content Studio with the left rail SEO panel open, showing SEO title, meta description, canonical URL and OG image fields" loading="lazy" width="1600" height="1000"><figcaption><span><b>STUDIO</b> // SEO PANEL</span><span>02</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="EMAIL STUDIO // TEMPLATES"><img src="assets/img/email-gallery.jpeg" alt="Email Studio template gallery with live rendered previews fitting each card" loading="lazy" width="1600" height="1000"><figcaption><span><b>EMAIL STUDIO</b> // TEMPLATES</span><span>03</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="BANNER STUDIO // GALLERY"><img src="assets/img/banners-gallery.jpeg" alt="Banner Studio gallery with live responsive banner previews and status badges" loading="lazy" width="1600" height="1000"><figcaption><span><b>BANNER STUDIO</b> // GALLERY</span><span>04</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="MEDIA // RIGHT-SIDE DRAWER"><img src="assets/img/media-drawer.jpeg" alt="Media library with the right-side detail drawer showing telemetry, usage and actions" loading="lazy" width="1600" height="1000"><figcaption><span><b>MEDIA</b> // RIGHT-SIDE DRAWER</span><span>05</span></figcaption></button>
+        <button class="shot reveal " type="button" data-label="ACCOUNT // CUSTOMER CENTRE"><img src="assets/img/account.jpeg" alt="Customer account centre with profile card, left navigation, counts and recent orders" loading="lazy" width="1600" height="1000"><figcaption><span><b>ACCOUNT</b> // CUSTOMER CENTRE</span><span>06</span></figcaption></button>
       </div>
       <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn" href="features.html">ALL SCREENS <span class="btn-arrow" aria-hidden="true"></span></a>
+        <a class="btn" href="features.html">All features &amp; screens <span class="btn-arrow" aria-hidden="true"></span></a>
       </div>
     </section>
 
@@ -162,7 +204,7 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
         <table>
           <thead><tr><th>Edition</th><th>Licensing</th><th>Audience</th><th>Notes</th></tr></thead>
           <tbody>
-            <tr><td><strong>Dakidarts</strong></td><td>LicenseHub enforced</td><td>Direct buyers</td><td>Signed certificate, write lock until activated.</td></tr>
+            <tr><td><strong>Dakidarts</strong></td><td>LicenseHub enforced</td><td>Direct buyers</td><td>Signed certificate, write lock until activated; heartbeat and update checks.</td></tr>
             <tr><td><strong>Codester</strong></td><td>Marketplace license</td><td>Codester buyers</td><td>No LicenseHub contact.</td></tr>
             <tr><td><strong>Demo</strong></td><td>None</td><td>Public preview</td><td>Read-only for everyone, deployed by Dakidarts®.</td></tr>
           </tbody>
@@ -178,11 +220,12 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
           <p>Start with the manual, then configure branding, theme and providers in Space.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a class="btn btn-primary" href="docs.html">OPEN THE MANUAL <span class="btn-arrow" aria-hidden="true"></span></a>
-          <a class="btn" href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">VIEW THE DEMO <span class="btn-arrow" aria-hidden="true"></span></a>
+          <a class="btn btn-primary" href="docs.html">Open the manual <span class="btn-arrow" aria-hidden="true"></span></a>
+          <a class="btn" href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">View the demo <span class="btn-arrow" aria-hidden="true"></span></a>
         </div>
       </div>
     </section>
+
   </main>
 
   <footer class="docs-footer shell">
@@ -209,14 +252,14 @@ python manage.py runserver 127.0.0.1:8801</code></pre>
     <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Dakidarts®</span>
-      <span>MUUSE v1.1.0</span>
-      <a href="#top">BACK TO TOP</a>
+      <span>MUUSE v1.2.0 · Buyer documentation</span>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 
-  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
     <div class="lightbox-inner">
-      <img data-lightbox-img src="" alt="">
+      <img data-lightbox-img src="assets/img/space.jpeg" alt="">
       <div class="lightbox-bar"><span data-lightbox-label></span><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">×</button></div>
     </div>
   </div>

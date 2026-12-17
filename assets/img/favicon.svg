@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MUUSE">
+  <rect width="64" height="64" rx="8" fill="#030508"/>
+  <rect x="4" y="4" width="56" height="56" rx="4" fill="none" stroke="#00FFA2" stroke-width="2"/>
+  <path d="M14 45V19l9 13 9-13v26" fill="none" stroke="#00FFA2" stroke-width="3.2" stroke-linejoin="miter"/>
+  <path d="M39 24l11 16M50 24L39 40" fill="none" stroke="#E2E8F0" stroke-width="3.2"/>
+</svg>

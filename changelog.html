@@ -4,115 +4,220 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Changelog // MUUSE Documentation</title>
-  <meta name="description" content="MUUSE release notes and changelog.">
+  <meta name="description" content="MUUSE release notes and changelog: release 1.2.0 studio, media and account centre upgrades plus 1.1.0 and 1.0.0.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#030508">
+  <link rel="canonical" href="https://muuse.dakidarts.com/changelog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MUUSE Documentation">
+  <meta property="og:title" content="Changelog // MUUSE Documentation">
+  <meta property="og:description" content="MUUSE release notes and changelog: release 1.2.0 studio, media and account centre upgrades plus 1.1.0 and 1.0.0.">
+  <meta property="og:url" content="https://muuse.dakidarts.com/changelog.html">
+  <meta property="og:image" content="https://muuse.dakidarts.com/assets/img/banners-gallery.jpeg">
+  <meta property="og:image:alt" content="MUUSE changelog screen">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Changelog // MUUSE Documentation">
+  <meta name="twitter:description" content="MUUSE release notes and changelog: release 1.2.0 studio, media and account centre upgrades plus 1.1.0 and 1.0.0.">
+  <meta name="twitter:image" content="https://muuse.dakidarts.com/assets/img/banners-gallery.jpeg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/docs.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://muuse.dakidarts.com/#organization", "name": "Dakidarts", "url": "https://dakidarts.com", "logo": "https://muuse.dakidarts.com/assets/img/logo.svg"}, {"@type": "WebSite", "@id": "https://muuse.dakidarts.com/#website", "name": "MUUSE Documentation", "url": "https://muuse.dakidarts.com/", "publisher": {"@id": "https://muuse.dakidarts.com/#organization"}, "inLanguage": "en"}, {"@type": "WebPage", "name": "Changelog // MUUSE Documentation", "description": "MUUSE release notes and changelog: release 1.2.0 studio, media and account centre upgrades plus 1.1.0 and 1.0.0.", "url": "https://muuse.dakidarts.com/changelog.html", "isPartOf": {"@id": "https://muuse.dakidarts.com/#website"}, "about": {"@type": "SoftwareApplication", "name": "MUUSE", "softwareVersion": "1.2.0", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}, "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://muuse.dakidarts.com/"}, {"@type": "ListItem", "position": 2, "name": "Changelog", "item": "https://muuse.dakidarts.com/changelog.html"}]}]}</script>
 </head>
 <body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="docs-hud">
-    <a class="hud-brand" href="index.html">MUUSE<span>//</span>DOCS</a>
-    <nav class="hud-nav" data-hud-nav aria-label="Documentation">
-      <a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html" class="is-active">Changelog</a><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a>
-    </nav>
-    <div class="hud-meta"><span class="chip chip-accent">V 1.1.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
+    <a class="hud-brand" href="index.html" aria-label="MUUSE documentation home"><span class="hud-mark" aria-hidden="true">M<span>//</span></span><span class="hud-label">MUUSE<span>//</span>DOCS</span></a>
+    <nav class="hud-nav" data-hud-nav aria-label="Documentation"><a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html" class="is-active" aria-current="page">Changelog</a><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo ↗</a></nav>
+    <div class="hud-meta"><span class="chip chip-accent">V 1.2.0</span><span class="chip">DAKIDARTS®</span><button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false">≡</button></div>
   </header>
 
-  <main class="page shell" style="padding-top:calc(var(--hud) + 48px);padding-bottom:60px">
-    <p class="eyebrow">RELEASES <b>//</b> CHANGELOG</p>
-    <h1 class="hero-title" style="font-size:clamp(32px,4.6vw,60px)">Release notes.</h1>
-    <p class="lede" style="margin-bottom:36px">Version history for MUUSE. Newest first.</p>
+  <main id="main" class="page">
 
-    <article class="frame" style="padding:clamp(20px,3vw,34px);margin-bottom:18px;border-color:var(--accent)">
-      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px">
-        <h2 style="margin:0;font-size:24px">1.1.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// OPERATIONS EXPANSION</span></h2>
-        <span class="chip chip-accent">CURRENT</span>
-      </div>
-      <h3>Email &amp; communication</h3>
-      <ul class="muted">
-        <li>One transactional mail service with a searchable Email log in Space. Receipts, contact acknowledgements, ticket replies, proposals, invitations, booking confirmations, surveys and staff digests share it.</li>
-        <li>Staff notification digests: unread items are emailed once and marked only after delivery succeeds.</li>
-      </ul>
-      <h3>Operations</h3>
-      <ul class="muted">
-        <li>Scheduled publishing for pages, collection items and campaigns via <code>manage.py publish_scheduled</code>.</li>
-        <li>Bulk actions and CSV export on every Space list (credentials excluded, spreadsheet-safe).</li>
-        <li>SLA watch, licence revalidation and analytics snapshots - all scheduled jobs documented in the manual.</li>
-        <li>Sidebar badges for what needs attention - unread notifications, refund asks, overdue tickets, threads waiting on the customer, unanswered messages, scheduled or expired banners, new service requests - each linking to its filtered list.</li>
-        <li>Saved filters on every list, private per staff member, alongside date and amount ranges and per-resource sorting.</li>
-      </ul>
-      <h3>Commerce &amp; support</h3>
-      <ul class="muted">
-        <li>Private order pages, order and licence lookup, printable invoices, licence keys at fulfilment and webhook replay from Space.</li>
-        <li>Satisfaction surveys when a ticket is resolved, with an email-guarded customer portal.</li>
-        <li>Moderated journal comments behind a global switch and a per-post flag.</li>
-        <li>Refunds in one place: a cross-order refunds list and a triage page where pending asks are approved (refunding the balance) or declined with an answer - pending-first for staff and for the customer's own account - with an order timeline on both sides.</li>
-      </ul>
-      <h3>Studio, media &amp; analytics</h3>
-      <ul class="muted">
-        <li>Shareable signed draft preview links from the Studio topbar.</li>
-        <li>Media usage tracking, duplicate detection, in-place file replacement and the <code>media_audit</code> command.</li>
-        <li>Media bulk actions (archive, restore, folder moves, zip download), CSV export of the filtered list, and a picker matching the library's search, filters, sort and saved filters.</li>
-        <li>UTM campaign attribution, hardened event intake, client-side outbound tracking and daily snapshots.</li>
-      </ul>
-      <h3>Team</h3>
-      <ul class="muted">
-        <li>Emailed team invitations (single use, seven days) and sign-out-everywhere.</li>
-        <li>Hand-written translations expanded to 296 strings per language across the five catalogues.</li>
-      </ul>
-    </article>
+    <div class="shell" style="padding-top:56px;padding-bottom:24px">
+      <p class="eyebrow">RELEASES <b>//</b> CHANGELOG</p>
+      <h1 class="hero-title" style="font-size:clamp(32px,4.6vw,60px)">Release notes.</h1>
+      <p class="lede">Version history for MUUSE. Newest first.</p>
+    </div>
+    <div class="shell" style="padding-bottom:60px">
 
-    <article class="frame" style="padding:clamp(20px,3vw,34px);margin-bottom:18px">
-      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px">
-        <h2 style="margin:0;font-size:24px">1.0.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// INITIAL RELEASE</span></h2>
-        <span class="chip">BASELINE</span>
-      </div>
-      <h3>Platform</h3>
-      <ul class="muted">
-        <li>Django 5.2 backend with UUID4 primary keys on every model.</li>
-        <li>Dynamic SiteSettings branding and ThemeSettings design tokens with light/dark palettes.</li>
-        <li>Six languages: English, French, Spanish, German, Portuguese and Arabic (RTL).</li>
-      </ul>
-      <h3>Content Studio</h3>
-      <ul class="muted">
-        <li>36 registered blocks with schema-driven inspector forms.</li>
-        <li>Draft/publish snapshots, revision history, editor locking, drag ordering, undo/redo, device preview and per-block translations.</li>
-        <li>Saved sections (block presets) and a shared media picker.</li>
-      </ul>
-      <h3>Space</h3>
-      <ul class="muted">
-        <li>Overview, analytics, 30+ paginated resources, tabbed settings, media library, license, audit log.</li>
-        <li>Dashboard framework re-skinned in MUUSE colours; full dark and light mode.</li>
-      </ul>
-      <h3>Business</h3>
-      <ul class="muted">
-        <li>Commerce with Stripe, PayPal, Flutterwave v4 and Paystack clients, signed webhooks, coupons and secure downloads.</li>
-        <li>Email Studio: subscribers, segments, templates, campaigns, deliveries, events and five provider types.</li>
-        <li>Service workspace: requests, proposals with client acceptance, engagements, milestones, time, availability and calls.</li>
-        <li>Support desk with contact intake, tickets, threads, canned responses, SLA and a customer portal.</li>
-        <li>Banners, notifications, first-party analytics and a full audit log.</li>
-      </ul>
-      <h3>Distribution</h3>
-      <ul class="muted">
-        <li>Dakidarts, Codester and demo editions from one tree.</li>
-        <li>LicenseHub certificate verification for the Dakidarts edition; read-only demo enforcement.</li>
-        <li>Deployment assets for Gunicorn, systemd and Nginx.</li>
-      </ul>
-    </article>
+      <article class="release is-current" id="v1-2-0">
+        <div class="release-head">
+          <h2>1.2.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// STUDIO, MEDIA &amp; ACCOUNT CENTRE</span></h2>
+          <span class="chip chip-accent">Current</span>
+        </div>
+        <div class="meta-line"><span class="chip">17 December 2026</span><span class="chip">960+ tests</span><span class="chip">Django 5.2</span></div>
 
-    <div class="callout"><b>Updating.</b> Keep a backup, replace the source files, run <code>pip install -r requirements.txt</code>, <code>python manage.py migrate</code>, <code>python manage.py collectstatic</code>, then restart the app server.</div>
+        <h3>Email Studio</h3>
+        <ul>
+          <li>Three-pane block editor shared with the Content Studio design language: structure list, live rendered preview, device widths, undo/redo, save, publish, duplicate and test send.</li>
+          <li>Schema-driven email block library with 12 blocks (heading, eyebrow, paragraph, image, button, quote, callout, signature, divider, spacer, columns, footer) used by both the editor and the server renderer.</li>
+          <li>Eleven transactional mail designs plus three campaign starters seeded on migrate; published keyed templates override built-in emails with a safe fallback when draft, archived or broken.</li>
+          <li>Images select from the shared media library (or URL); the gallery renders every template as a sandboxed live preview scaled to fit each card, with rendered subject lines.</li>
+          <li>Resend added as a first-class provider; provider webhooks are de-duplicated by event id; unsubscribe changes via confirmation POST with suppression; <code>double_opt_in</code> block setting is honoured.</li>
+        </ul>
+
+        <h3>Banner Studio</h3>
+        <ul>
+          <li>Ten editable banner presets including announcement bars, inline strips, popup cards, popup with image, popup with video and popup notice.</li>
+          <li>Rich sanitised body copy, secondary CTA, library image/video or video URL, image position and alt text.</li>
+          <li>Public popup behaviour with configurable delay, frequency cap, dismiss, Escape close and remember-dismissed; sticky weighted A/B variants with per-variant telemetry.</li>
+          <li>Gallery cards render responsive live banner previews; targeting preview shows what a path/language/device visitor would see.</li>
+        </ul>
+
+        <h3>Media library, S3 + CloudFront</h3>
+        <ul>
+          <li>Runtime <code>StorageSettings</code> singleton: driver (auto / local / S3), bucket, region, endpoint, encrypted secret, path prefix, custom domain, cache control, querystring auth and CloudFront distribution id, with <code>AWS_*</code> env fallbacks.</li>
+          <li>Public media URLs switch to the CDN domain when configured; local public files can be synced to the bucket with <code>media_sync_cdn</code> and CloudFront paths invalidated from Settings or the command.</li>
+          <li>New right-side media drawer with live detail fetch, telemetry (size, dimensions, type, usages, downloads, checksum, colour), inline edit form, regenerate, archive, delete, copy URL and full-image lightbox.</li>
+          <li>Private uploads moved outside <code>MEDIA_ROOT</code>; replacement uploads and profile avatars pass the upload policy; focal-point inputs validated.</li>
+        </ul>
+
+        <h3>Content Studio SEO &amp; page settings</h3>
+        <ul>
+          <li>Left rail is now tabbed: Sections, SEO, History and Settings - wiring SEO title/description counters, canonical URL, OG image picker, noindex, sitemap/search inclusion, require-login and custom CSS.</li>
+          <li>Public rendering honours canonical, Open Graph image, custom CSS, login-only pages and search/sitemap exclusions; page settings API added; scheduled publish can be cancelled.</li>
+          <li>Settings rail adds schedule, cancel schedule, JSON export, import and duplicate; block data and translations are sanitised server-side on every write, import and restore; staff-only block types enforced.</li>
+        </ul>
+
+        <h3>Customer account centre</h3>
+        <ul>
+          <li>Redesigned <code>/account/</code> shell with profile card, validated profile photo upload/remove, initials fallback and left navigation with live counts.</li>
+          <li>All account pages share the new shell: orders (with search and status filters), downloads, licenses, deliverables, invoices, refunds, addresses, profile and security.</li>
+          <li>Security panel links 2FA, passkeys, active sessions and sign-in history; download-my-data stays available.</li>
+        </ul>
+
+        <h3>Space UI &amp; hardening</h3>
+        <ul>
+          <li>Sidebar reads ThemeSettings tokens in light and dark modes, shows the site logo with dark/mark fallback, removes star icons and marks the exact active section; duplicate notification/audit entries removed.</li>
+          <li>Theme-aware navbar toggles, pagination on all custom lists, empty states across analytics/tickets/orders/team/search, cookie notice truly hides when dismissed, numeric bulk labels.</li>
+          <li>Provider refund APIs for Stripe, PayPal, Flutterwave and Paystack; idempotent refund webhooks create Refund rows and revoke grants; Stripe validates payment status, amount and currency; PayPal marks paid on capture completion; Paystack return verification; checkout validates provider selection; coupon minimums compare against the real cart subtotal; download requires a paid order.</li>
+          <li>Search excludes private media and publishes only public vocabulary, hashes stored IPs, respects the search switch and feeds search insights; analytics skips newsletter/go/sitemap paths and snapshot revenue counts sold orders net of refunds.</li>
+          <li>Services: new deliverable versions keep their file and accepted proposals link the matching customer account. Support: contact-form and auto-acknowledge switches wired. Licensing: first activation persists before audit rows, keys encrypted at rest, <code>LICENSE_ENFORCEMENT</code> honoured.</li>
+        </ul>
+      </article>
+
+      <article class="release" id="v1-1-0">
+        <div class="release-head">
+          <h2>1.1.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// OPERATIONS EXPANSION</span></h2>
+          <span class="chip">11 December 2026</span>
+        </div>
+        <h3>Email &amp; communication</h3>
+        <ul>
+          <li>One transactional mail service with a searchable Email log in Space. Receipts, contact acknowledgements, ticket replies, proposals, invitations, booking confirmations, surveys and staff digests share it.</li>
+          <li>Staff notification digests: unread items are emailed once and marked only after delivery succeeds.</li>
+        </ul>
+        <h3>Operations</h3>
+        <ul>
+          <li>Scheduled publishing for pages, collection items and campaigns via <code>manage.py publish_scheduled</code>.</li>
+          <li>Bulk actions and CSV export on every Space list (credentials excluded, spreadsheet-safe).</li>
+          <li>SLA watch, licence revalidation and analytics snapshots - all scheduled jobs documented in the manual.</li>
+          <li>Sidebar badges for what needs attention - unread notifications, refund asks, overdue tickets, threads waiting on the customer, unanswered messages, scheduled or expired banners, new service requests - each linking to its filtered list.</li>
+          <li>Saved filters on every list, private per staff member, alongside date and amount ranges and per-resource sorting.</li>
+        </ul>
+        <h3>Commerce &amp; support</h3>
+        <ul>
+          <li>Private order pages, order and licence lookup, printable invoices, licence keys at fulfilment and webhook replay from Space.</li>
+          <li>Satisfaction surveys when a ticket is resolved, with an email-guarded customer portal.</li>
+          <li>Moderated journal comments behind a global switch and a per-post flag.</li>
+          <li>Refunds in one place: a cross-order refunds list and a triage page where pending asks are approved (refunding the balance) or declined with an answer - pending-first for staff and for the customer's own account - with an order timeline on both sides.</li>
+        </ul>
+        <h3>Studio, media &amp; analytics</h3>
+        <ul>
+          <li>Shareable signed draft preview links from the Studio topbar.</li>
+          <li>Media usage tracking, duplicate detection, in-place file replacement and the <code>media_audit</code> command.</li>
+          <li>Media bulk actions (archive, restore, folder moves, zip download), CSV export of the filtered list, and a picker matching the library's search, filters, sort and saved filters.</li>
+          <li>UTM campaign attribution, hardened event intake, client-side outbound tracking and daily snapshots.</li>
+        </ul>
+        <h3>Team &amp; localisation</h3>
+        <ul>
+          <li>Emailed team invitations (single use, seven days) and sign-out-everywhere.</li>
+          <li>Hand-written catalogues for EN, FR, ES, DE, PT and AR (RTL) now carry more than 1,200 message entries per language; newly added English interface strings are queued for translation.</li>
+        </ul>
+      </article>
+
+      <article class="release" id="v1-0-0">
+        <div class="release-head">
+          <h2>1.0.0 <span class="faint" style="font-size:12px;font-family:var(--mono);letter-spacing:.12em">// INITIAL RELEASE</span></h2>
+          <span class="chip">Baseline</span>
+        </div>
+        <h3>Platform</h3>
+        <ul>
+          <li>Django 5.2 backend with UUID4 primary keys on every model.</li>
+          <li>Dynamic SiteSettings branding and ThemeSettings design tokens with light/dark palettes.</li>
+          <li>Six languages: English, French, Spanish, German, Portuguese and Arabic (RTL).</li>
+        </ul>
+        <h3>Content Studio</h3>
+        <ul>
+          <li>36 registered blocks with schema-driven inspector forms.</li>
+          <li>Draft/publish snapshots, revision history, editor locking, drag ordering, undo/redo, device preview and per-block translations.</li>
+          <li>Saved sections (block presets) and a shared media picker.</li>
+        </ul>
+        <h3>Space</h3>
+        <ul>
+          <li>Overview, analytics, 30+ paginated resources, tabbed settings, media library, license, audit log.</li>
+          <li>Dashboard framework re-skinned in MUUSE colours; full dark and light mode.</li>
+        </ul>
+        <h3>Business</h3>
+        <ul>
+          <li>Commerce with Stripe, PayPal, Flutterwave and Paystack clients, signed webhooks, coupons and secure downloads.</li>
+          <li>Email Studio: subscribers, segments, templates, campaigns, deliveries, events and providers.</li>
+          <li>Service workspace: requests, proposals with client acceptance, engagements, milestones, time, availability and calls.</li>
+          <li>Support desk with contact intake, tickets, threads, canned responses, SLA and a customer portal.</li>
+          <li>Banners, notifications, first-party analytics and a full audit log.</li>
+        </ul>
+        <h3>Distribution</h3>
+        <ul>
+          <li>Dakidarts, Codester and demo editions from one tree.</li>
+          <li>LicenseHub certificate verification for the Dakidarts edition; read-only demo enforcement.</li>
+          <li>Deployment assets for Gunicorn, systemd and Nginx.</li>
+        </ul>
+      </article>
+
+      <div class="callout"><b>Updating.</b> Keep a backup, replace the source files, run <code>pip install -r requirements.txt</code>, <code>python manage.py migrate</code>, <code>python manage.py collectstatic</code>, then restart the app server.</div>
+    </div>
+
   </main>
 
   <footer class="docs-footer shell">
     <div class="footer-grid">
-      <div class="footer-col"><p>Documentation</p><a href="index.html">Overview</a><a href="features.html">Features</a><a href="docs.html">Manual</a><a href="changelog.html">Changelog</a></div>
-      <div class="footer-col"><p>Product</p><a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo</a><a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a><a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a></div>
-      <div class="footer-col"><p>Dakidarts®</p><a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a><a href="mailto:support@muuse.dev">support@muuse.dev</a></div>
+      <div class="footer-col">
+        <p>Documentation</p>
+        <a href="index.html">Overview</a>
+        <a href="features.html">Features</a>
+        <a href="docs.html">Manual</a>
+        <a href="changelog.html">Changelog</a>
+      </div>
+      <div class="footer-col">
+        <p>Product</p>
+        <a href="https://demo-muuse.dakidarts.com" target="_blank" rel="noopener">Live demo</a>
+        <a href="https://dakidarts.com/shop/muuse" target="_blank" rel="noopener">Buy on Dakidarts</a>
+        <a href="https://www.codester.com/" target="_blank" rel="noopener">Buy on Codester</a>
+      </div>
+      <div class="footer-col">
+        <p>Dakidarts®</p>
+        <a href="https://dakidarts.com" target="_blank" rel="noopener">dakidarts.com</a>
+        <a href="mailto:support@muuse.dev">support@muuse.dev</a>
+      </div>
     </div>
     <p class="footer-word" aria-hidden="true">MUUSE<span>//</span></p>
-    <div class="footer-bottom"><span>© <span data-year>2026</span> Dakidarts®</span><span>MUUSE v1.1.0</span><a href="#top">BACK TO TOP</a></div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Dakidarts®</span>
+      <span>MUUSE v1.2.0 · Buyer documentation</span>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
+
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
+    <div class="lightbox-inner">
+      <img data-lightbox-img src="assets/img/space.jpeg" alt="">
+      <div class="lightbox-bar"><span data-lightbox-label></span><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">×</button></div>
+    </div>
+  </div>
+
   <script src="assets/js/docs.js"></script>
 </body>
 </html>
