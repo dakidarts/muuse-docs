@@ -35,7 +35,7 @@ The product source (Django backend, Space dashboard, Content Studio, Email Studi
 
 | Page | Purpose |
 | --- | --- |
-| [`index.html`](index.html) | Overview, release 1.2 highlights, platform telemetry, system index, screenshot gallery, quick start and editions. |
+| [`index.html`](index.html) | Overview, release 1.0 highlights, platform telemetry, system index, screenshot gallery, quick start and editions. |
 | [`features.html`](features.html) | Full feature catalogue with live screenshots for the public site, Content Studio, Email Studio, Banner Studio, Space, account centre and operations engines. |
 | [`docs.html`](docs.html) | The operator's manual — 23 sections from requirements and installation through every Space surface, SEO, media/CDN, commerce, email, banners, search, analytics, account centre, licensing, deployment, troubleshooting, FAQ and scheduled jobs. |
 | [`changelog.html`](changelog.html) | Release notes for 1.2.0, 1.1.0 and the 1.0.0 baseline. |
@@ -65,7 +65,7 @@ Open `index.html` directly from disk works too; the only network requests are Go
 
 ```text
 .
-├── index.html              # overview + release 1.2 highlights
+├── index.html              # overview + release 1.0 highlights
 ├── features.html           # feature catalogue + screenshot galleries
 ├── docs.html               # operator's manual (23 sections, sticky TOC)
 ├── changelog.html          # release notes
