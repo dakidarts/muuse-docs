@@ -10,7 +10,7 @@
   <a href="https://muuse.dakidarts.com"><img src="https://img.shields.io/badge/live-muuse.dakidarts.com-00FFA2?style=for-the-badge&labelColor=030508" alt="Live documentation"></a>
   <a href="changelog.html"><img src="https://img.shields.io/badge/version-1.2.0-00FFA2?style=for-the-badge&labelColor=030508" alt="Version 1.2.0"></a>
   <img src="https://img.shields.io/badge/Django-5.2%20LTS-00FFA2?style=for-the-badge&labelColor=030508" alt="Django 5.2 LTS">
-  <img src="https://img.shields.io/badge/tests-960%2B%20passing-00FFA2?style=for-the-badge&labelColor=030508" alt="960+ tests passing">
+  <img src="https://img.shields.io/badge/tests-980%2B%20passing-00FFA2?style=for-the-badge&labelColor=030508" alt="980+ tests passing">
   <img src="https://img.shields.io/badge/deploy-static%20HTML-00FFA2?style=for-the-badge&labelColor=030508" alt="Static HTML">
   <img src="https://img.shields.io/badge/license-commercial-E2E8F0?style=for-the-badge&labelColor=030508" alt="Commercial license">
 </p>
@@ -43,7 +43,7 @@ The product source (Django backend, Space dashboard, Content Studio, Email Studi
 
 ## Screenshots
 
-Captured from the running application (not mockups) at 2000 × 1250, resized to 1600 × 1000 JPEG for the site.
+Captured from the running application (not mockups), then resized to 1600 px wide JPEG for the site. Every image is a real screen, refreshed whenever a surface changes.
 
 | | |
 | --- | --- |
